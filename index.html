@@ -324,8 +324,8 @@ gtag('config', 'G-E3JN17HCQ4');
  const ANUNCIE_URL = 'https://cupons.watigo.app/anuncie.html';
  // Trava anti-cache: versão desta edição do conteúdo e horário desta publicação (America/New_York, 24h).
  const VERSAO_EDICAO = '2026-11-27';
- const ATUALIZADO_HORA = '14:39';
- const ATUALIZADO_EM_ISO = '2026-11-28T14:39:35-05:00';
+ const ATUALIZADO_HORA = '15:03';
+ const ATUALIZADO_EM_ISO = '2026-11-28T15:03:46-05:00';
  const BUSINESS_WA = '14077847055';
  // Alt localizado da arte oficial da campanha patrocinada (banner embutido na oferta patrocinada).
  const ADV_ART_ALT = {pt:'Divulgue sua oferta para brasileiros na Central Florida',es:'Promociona tu oferta entre los brasileños de Florida Central',en:'Promote your offer to Brazilians in Central Florida'};
@@ -1959,6 +1959,18 @@ gtag('config', 'G-E3JN17HCQ4');
    return location.pathname + (qs ? '?' + qs : '');
   } catch { return location.pathname; }
  }
+ function scrollToSegHead() {
+  const el = get('segview');
+  if (!el || el.hidden) return;
+  requestAnimationFrame(() => {
+   requestAnimationFrame(() => {
+    let dest = el.getBoundingClientRect().top + (window.scrollY || 0);
+    const banner = document.getElementById('juno-update-banner');
+    if (banner && !banner.hidden && banner.offsetHeight > 0) dest -= banner.offsetHeight;
+    window.scrollTo(0, Math.max(0, dest));
+   });
+  });
+ }
  function renderSegmentHead() {
   const t = UI[lang];
   get('segview-back').textContent = t.segBack;
@@ -1983,7 +1995,7 @@ gtag('config', 'G-E3JN17HCQ4');
  }
  function openSegment(name, push) {
   if (!CATS[name]) return;
-  if (view === 'segment' && selected === name) { window.scrollTo(0,0); return; }
+  if (view === 'segment' && selected === name) { scrollToSegHead(); return; }
   if (push && view === 'home') { try { history.replaceState({view:'home', list:listSnapshot()},'',homeUrl()); } catch {} }
   selected = name;
   currentOffer = null;
@@ -1991,6 +2003,7 @@ gtag('config', 'G-E3JN17HCQ4');
   showView('segment');
   renderSegmentHead();
   render();
+  scrollToSegHead();
   registrarEvento('ver_segmento', null, {segmento:name});
   if (push) { try { history.pushState({view:'segment', segmento:name, list:listSnapshot()},'',segmentoUrl(name)); segPushed = true; } catch {} }
  }
@@ -2030,6 +2043,7 @@ gtag('config', 'G-E3JN17HCQ4');
    showView('segment');
    renderSegmentHead();
    render();
+   scrollToSegHead();
    try { history.replaceState({view:'segment', segmento:offerReturnSeg, list:listSnapshot()},'',segmentoUrl(offerReturnSeg)); } catch {}
    return;
   }
@@ -2061,6 +2075,7 @@ gtag('config', 'G-E3JN17HCQ4');
    showView('segment');
    renderSegmentHead();
    render();
+   scrollToSegHead();
    return;
   }
   if (!state) {
@@ -2077,6 +2092,7 @@ gtag('config', 'G-E3JN17HCQ4');
     showView('segment');
     renderSegmentHead();
     render();
+    scrollToSegHead();
     return;
    }
    if (view === 'segment') {
