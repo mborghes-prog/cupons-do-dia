@@ -179,6 +179,9 @@ gtag('config', 'G-E3JN17HCQ4');
 #juno-studio .seg-main{min-width:0}
 #juno-studio .seg-counts{display:block;font-size:13px;color:var(--muted);margin-top:3px}
 #juno-studio .back-btn{margin-bottom:14px}
+#juno-studio .segview-head{display:flex;align-items:center;gap:13px;margin:0 0 14px}
+#juno-studio .segview-sub{margin:3px 0 0;font-size:13px;color:var(--muted)}
+#juno-studio .seg-mode .hero,#juno-studio .seg-mode .quero{display:none}
 #juno-studio .offer-view .value{font-size:clamp(28px,5vw,44px)}
 #juno-studio .badge{display:inline-flex;font-size:11px;font-weight:800;border-radius:6px;padding:3px 8px;background:var(--soft);color:var(--text);white-space:nowrap}
 #juno-studio .badge-expired,#juno-studio .badge-draft{background:#b3261e;color:#fff}
@@ -290,6 +293,7 @@ gtag('config', 'G-E3JN17HCQ4');
           <button class="secondary" id="juno-mylist-clear" type="button">Limpar</button>
         </div>
       </div>
+      <div id="juno-segview" hidden><button class="secondary back-btn" id="juno-segview-back" type="button">← Voltar</button><div class="segview-head"><span class="seg-icon" id="juno-segview-icon" aria-hidden="true"></span><div class="seg-main"><h2 id="juno-segview-title"></h2><span id="juno-segview-count" class="count seg-counts" aria-live="polite"></span><p id="juno-segview-sub" class="segview-sub" hidden></p></div></div></div>
       <div class="seg-head"><span class="seg-icon" id="juno-seg-icon" aria-hidden="true">🏷️</span><div class="seg-main"><h2 id="juno-section">Ofertas da edição</h2><span id="juno-count" class="count seg-counts" aria-live="polite"></span></div></div>
       <div class="cards" id="juno-cards"></div>
       <p class="status" id="juno-status" role="status"></p>
@@ -320,8 +324,8 @@ gtag('config', 'G-E3JN17HCQ4');
  const ANUNCIE_URL = 'https://cupons.watigo.app/anuncie.html';
  // Trava anti-cache: versão desta edição do conteúdo e horário desta publicação (America/New_York, 24h).
  const VERSAO_EDICAO = '2026-11-27';
- const ATUALIZADO_HORA = '12:48';
- const ATUALIZADO_EM_ISO = '2026-11-28T12:48:36-05:00';
+ const ATUALIZADO_HORA = '14:39';
+ const ATUALIZADO_EM_ISO = '2026-11-28T14:39:35-05:00';
  const BUSINESS_WA = '14077847055';
  // Alt localizado da arte oficial da campanha patrocinada (banner embutido na oferta patrocinada).
  const ADV_ART_ALT = {pt:'Divulgue sua oferta para brasileiros na Central Florida',es:'Promociona tu oferta entre los brasileños de Florida Central',en:'Promote your offer to Brazilians in Central Florida'};
@@ -885,9 +889,9 @@ gtag('config', 'G-E3JN17HCQ4');
  let quickCode = false;
  let quickSort = false;
  const UI = {
-  pt:{edition:'Sexta-feira, 27 de novembro de 2026 · Black Friday',updatedSuffix:' · atualizado às ' + ATUALIZADO_HORA,updateBanner:'🆕 Nova edição disponível — toque pra atualizar',title:'Cupons em destaque',intro:'Destaques da edição — toque no cupom e vá direto à loja.',lead:'Destaque da edição',feature:'30% OFF extra na Nike',detail:'Nike · código CYBER até 29/11',storeGo:'Ver na loja',queroTitle:'📲 Receba os Cupons no seu WhatsApp',queroText:'Toda seg, qua e sex, a edição nova no seu WhatsApp. É grátis.',queroBtn:'QUERO RECEBER OS CUPONS',searchLabel:'Buscar ofertas',searchPlaceholder:'Loja, oferta, código ou SKU',all:'Todas',allSub:'A edição completa de hoje',pennySub:'Produtos a US$ 0,01 relatados pela comunidade',grpEat:'Comer e beber',grpFashion:'Moda e beleza',grpHome:'Casa e tech',grpOut:'Sair e viver',heroPrice:'de {de} por {por}',heading:'Ofertas da edição',countOne:'oferta',countMany:'ofertas',brandOne:'marca',brandMany:'marcas',typeLabel:'Tipo e alcance',tipoLabel:'Tipo',canalLabel:'Canal',locLabel:'Localização',allTipo:'Todos',allCanal:'Todos',allLoc:'Todas',canalOnline:'Online',canalPresencial:'Presencial',canalApp:'Somente no app',locCentral:'Central Florida',locOnlineUS:'Online nos EUA',quickLabel:'Busca rápida',qfToday:'Vence hoje',qfCode:'Com código',qfSort:'Maior % anunciado',noResults:'Nenhuma oferta encontrada. Experimente outra categoria ou termo.',noBrands:'Nenhuma marca neste segmento.',brandsAll:'Marcas e lojas da edição',brandsIn:'Marcas em ',novo:'NOVO',escolha:'⭐ Escolha da Juno',codeLabel:'Código',copyCode:'Copiar código',copySku:'Copiar sku',copiedFlash:'✓ Copiado!',copiedStatus:'Copiado!',copyManual:'Selecione e copie manualmente: ',howPrefix:'Como resgatar: ',howFallback:'Consulte a oferta para resgatar',validUntil:'Válido até ',expires48:'Vence em até 48h',expired:'Expirada',myList:'Minha lista',myListEmpty:'Sua lista está vazia — toque em + Minha lista nas ofertas que quiser guardar.',copyMyList:'Copiar minha lista',clear:'Limpar',addMine:'+ Minha lista',inMine:'✓ Na minha lista',join:'Receber no WhatsApp',shareBtn:'Compartilhar no WhatsApp',copyLink:'Copiar link',shareNative:'Compartilhar',productsTitle:'Produtos em destaque',invite:'Cupons do Dia · ofertas dos EUA em português. ',notice:'Ofertas verificadas nas fontes oficiais e comunitárias indicadas; códigos de agregador devem ser testados no checkout. Edições às segundas, quartas e sextas.',backOffers:'← Voltar às ofertas',details:'Detalhes',tfProdutos:'Produtos',tfServicos:'Serviços',tfOnline:'Online nos EUA',tfLocal:'Central Florida',emptyServicos:'Nenhum serviço publicado por enquanto. Limpe o filtro para ver as ofertas de produtos da edição.',seeHow:'Veja como resgatar: ',onlineWord:'Online',startsBadge:'Começa em ',expiredBadge:'Oferta expirada',sponsored:'Patrocinado',draftBadge:'RASCUNHO — TESTE',detChannel:'Canal',detStarts:'Início',detValid:'Validade',detRules:'Condições',detMin:'Compra mínima',detWhere:'Onde vale',detSource:'Fonte',srcOficial:'Fonte oficial',srcAgregador:'Código de agregador',srcComunidade:'Relato da comunidade',srcParceiro:'Parceiro',verifiedOn:'conferido em',howTitle:'Como usar',locTbc:'Localidade a confirmar',saiuEdicao:'Saiu da edição',unavailableTitle:'Oferta indisponível',unavailableText:'Não encontramos esta oferta — ela pode ter saído da edição ou o link pode estar incompleto. Veja as ofertas vigentes abaixo.',seeCurrent:'Ver ofertas vigentes',demoBadge:'DEMONSTRAÇÃO — não é uma oferta real',funcionouBtn:'✅ Funcionou para mim',funcionouThanks:'Obrigado pelo retorno!',funcionouMarked:'✓ Você marcou que funcionou',reportBtn:'⚠️ Reportar problema',feedbackNote:'Cada retorno é uma contribuição sua, registrada junto com esta oferta e a data de hoje. Não exibimos nenhuma contagem pública.',pennyUnit:'Unidade/cidade',pennyReportDate:'Data do relato',pennyAvail:'Disponibilidade a confirmar',reportMsgHead:'Olá! Quero reportar um problema em uma oferta do Cupons do Dia:',removeMine:'Remover',pennyWarn:'Achado Penny: é um relato da comunidade — confirme o preço e o estoque na unidade antes de sair de casa.',redeemStore:'Ver oferta na loja',redeemCode:'Copiar cupom',redeemService:'Agendar com a empresa',affiliateNote:'Podemos receber comissão se você comprar por este link',suggestTitle:'Ofertas vigentes que podem te interessar',advLink:'Anuncie sua oferta',noResultsFor:"Não encontramos ofertas para '{termo}'",clearFilters:'Limpar filtros',relatedTitle:'Ofertas relacionadas',wantFind:'Quero encontrar essa oferta',reqTermLabel:'Buscar ofertas',reqCityLabel:'Cidade (opcional)',reqSend:'Enviar pedido pelo WhatsApp',reqNote:'O pedido abre no seu WhatsApp — é só tocar em enviar. Assim ele chega pra gente e entra na fila de monitoramento.',reqOpened:'Abrimos o WhatsApp pra você concluir o envio.',reqMsgHead:'🛍️ Cupons do Dia — quero encontrar uma oferta',reqMsgSearch:'Busca: ',reqMsgCity:'Cidade: ',custoTpl:'Leve {qtd} por {total} · aprox. {unit} por unidade',fixedTitle:'Páginas fixas',fixedPublix:'Ofertas do Publix',fixedBeleza:'Cupons de beleza nos EUA',fixedServicos:'Serviços com desconto em Orlando',activeOne:'oferta ativa',activeMany:'ofertas ativas',cadence:'Atualizado todo dia · Edição completa seg · qua · sex',versionStamp:'Edição de {data} · atualizado às {hora}',refreshBtn:'↻ Atualizar página',upToDate:'Você já está na versão mais recente ✓'},
-  es:{edition:'Viernes, 27 de noviembre de 2026 · Black Friday',updatedSuffix:' · actualizado a las ' + ATUALIZADO_HORA,updateBanner:'🆕 Nueva edición disponible — toca para actualizar',title:'Cupones destacados',intro:'Destacados de la edición — toca el cupón y ve directo a la tienda.',lead:'Destacado de la edición',feature:'30% OFF extra en Nike',detail:'Nike · código CYBER hasta el 29/11',storeGo:'Ver en la tienda',queroTitle:'📲 Recibe los Cupones en tu WhatsApp',queroText:'Cada lun, mié y vie, la edición nueva en tu WhatsApp. Es gratis.',queroBtn:'QUIERO RECIBIR LOS CUPONES',searchLabel:'Buscar ofertas',searchPlaceholder:'Tienda, oferta, código o SKU',all:'Todas',allSub:'La edición completa de hoy',pennySub:'Productos a US$ 0,01 reportados por la comunidad',grpEat:'Comer y beber',grpFashion:'Moda y belleza',grpHome:'Casa y tech',grpOut:'Salir y vivir',heroPrice:'de {de} a {por}',heading:'Ofertas de la edición',countOne:'oferta',countMany:'ofertas',brandOne:'marca',brandMany:'marcas',typeLabel:'Tipo y alcance',tipoLabel:'Tipo',canalLabel:'Canal',locLabel:'Ubicación',allTipo:'Todos',allCanal:'Todos',allLoc:'Todas',canalOnline:'En línea',canalPresencial:'Presencial',canalApp:'Solo en la app',locCentral:'Florida Central',locOnlineUS:'Online en EE. UU.',quickLabel:'Búsqueda rápida',qfToday:'Vence hoy',qfCode:'Con código',qfSort:'Mayor % anunciado',noResults:'No se encontraron ofertas. Prueba con otra categoría o término de búsqueda.',noBrands:'Ninguna marca en este segmento.',brandsAll:'Marcas y tiendas de la edición',brandsIn:'Marcas en ',novo:'NUEVO',escolha:'⭐ Elección de Juno',codeLabel:'Código',copyCode:'Copiar código',copySku:'Copiar SKU',copiedFlash:'✓ ¡Copiado!',copiedStatus:'¡Copiado!',copyManual:'Selecciona y copia manualmente: ',howPrefix:'Cómo canjear: ',howFallback:'Consulta la oferta para canjear',validUntil:'Válido hasta el ',expires48:'Vence en 48 h o menos',expired:'Expirada',myList:'Mi lista',myListEmpty:'Tu lista está vacía — toca + Mi lista en las ofertas que quieras guardar.',copyMyList:'Copiar mi lista',clear:'Borrar',addMine:'+ Mi lista',inMine:'✓ En mi lista',join:'Recibir por WhatsApp',shareBtn:'Compartir por WhatsApp',copyLink:'Copiar enlace',shareNative:'Compartir',productsTitle:'Productos destacados',invite:'Cupons do Dia · ofertas de EE. UU. en español. ',notice:'Ofertas verificadas en las fuentes oficiales y comunitarias indicadas; los códigos de agregador deben probarse al pagar. Ediciones los lunes, miércoles y viernes.',backOffers:'← Volver a las ofertas',details:'Detalles',tfProdutos:'Productos',tfServicos:'Servicios',tfOnline:'Online en EE. UU.',tfLocal:'Florida Central',emptyServicos:'Todavía no hay servicios publicados. Quita el filtro para ver las ofertas de productos de la edición.',seeHow:'Mira cómo canjear: ',onlineWord:'En línea',startsBadge:'Empieza el ',expiredBadge:'Oferta vencida',sponsored:'Patrocinado',draftBadge:'BORRADOR — PRUEBA',detChannel:'Canal',detStarts:'Inicio',detValid:'Vigencia',detRules:'Condiciones',detMin:'Compra mínima',detWhere:'Dónde aplica',detSource:'Fuente',srcOficial:'Fuente oficial',srcAgregador:'Código de agregador',srcComunidade:'Reporte de la comunidad',srcParceiro:'Socio',verifiedOn:'verificado el',howTitle:'Cómo usar',locTbc:'Ubicación por confirmar',saiuEdicao:'Salió de la edición',unavailableTitle:'Oferta no disponible',unavailableText:'No encontramos esta oferta — puede haber salido de la edición o el enlace puede estar incompleto. Mira las ofertas vigentes abajo.',seeCurrent:'Ver ofertas vigentes',demoBadge:'DEMOSTRACIÓN — no es una oferta real',funcionouBtn:'✅ Me funcionó',funcionouThanks:'¡Gracias por tu comentario!',funcionouMarked:'✓ Marcaste que te funcionó',reportBtn:'⚠️ Reportar un problema',feedbackNote:'Cada comentario es una contribución tuya, registrada junto con esta oferta y la fecha de hoy. No mostramos ningún conteo público.',pennyUnit:'Tienda/ciudad',pennyReportDate:'Fecha del reporte',pennyAvail:'Disponibilidad por confirmar',reportMsgHead:'¡Hola! Quiero reportar un problema en una oferta de Cupons do Dia:',removeMine:'Quitar',pennyWarn:'Hallazgo Penny: es un reporte de la comunidad — confirma el precio y el stock en la tienda antes de salir de casa.',redeemStore:'Ver la oferta en la tienda',redeemCode:'Copiar cupón',redeemService:'Agendar con la empresa',affiliateNote:'Podemos recibir una comisión si compras a través de este enlace',suggestTitle:'Ofertas vigentes que te pueden interesar',advLink:'Anuncia tu oferta',noResultsFor:"No encontramos ofertas para '{termo}'",clearFilters:'Borrar filtros',relatedTitle:'Ofertas relacionadas',wantFind:'Quiero encontrar esta oferta',reqTermLabel:'Buscar ofertas',reqCityLabel:'Ciudad (opcional)',reqSend:'Enviar pedido por WhatsApp',reqNote:'El pedido se abre en tu WhatsApp — solo tienes que tocar enviar. Así nos llega y entra en la fila de seguimiento.',reqOpened:'Abrimos WhatsApp para que completes el envío.',reqMsgHead:'🛍️ Cupons do Dia — quiero encontrar una oferta',reqMsgSearch:'Búsqueda: ',reqMsgCity:'Ciudad: ',custoTpl:'Lleva {qtd} por {total} · aprox. {unit} por unidad',fixedTitle:'Páginas fijas',fixedPublix:'Ofertas de Publix',fixedBeleza:'Cupones de belleza en EE. UU.',fixedServicos:'Servicios con descuento en Orlando',activeOne:'oferta activa',activeMany:'ofertas activas',cadence:'Actualizado todos los días · Edición completa lun · mié · vie',versionStamp:'Edición del {data} · actualizado a las {hora}',refreshBtn:'↻ Actualizar página',upToDate:'Ya tienes la versión más reciente ✓'},
-  en:{edition:'Friday, November 27, 2026 · Black Friday',updatedSuffix:' · updated at ' + ATUALIZADO_HORA,updateBanner:'🆕 New edition available — tap to update',title:'Featured coupons',intro:"This edition's highlights — tap a coupon to go straight to the store.",lead:'Edition highlight',feature:'Extra 30% OFF at Nike',detail:'Nike · code CYBER until 11/29',storeGo:'View at store',queroTitle:'📲 Get the Coupons on your WhatsApp',queroText:"Every Mon, Wed and Fri, the new edition on your WhatsApp. It's free.",queroBtn:'I WANT THE COUPONS',searchLabel:'Search deals',searchPlaceholder:'Store, deal, code or SKU',all:'All',allSub:"Today's full edition",pennySub:'Products for US$ 0.01 reported by the community',grpEat:'Eat & drink',grpFashion:'Fashion & beauty',grpHome:'Home & tech',grpOut:'Out & about',heroPrice:'from {de} to {por}',heading:'Deals in this edition',countOne:'deal',countMany:'deals',brandOne:'brand',brandMany:'brands',typeLabel:'Type & reach',tipoLabel:'Type',canalLabel:'Channel',locLabel:'Location',allTipo:'All',allCanal:'All',allLoc:'All',canalOnline:'Online',canalPresencial:'In person',canalApp:'App only',locCentral:'Central Florida',locOnlineUS:'Online in the US',quickLabel:'Quick filters',qfToday:'Expires today',qfCode:'With code',qfSort:'Highest advertised %',noResults:'No deals found. Try another category or search term.',noBrands:'No brands in this segment.',brandsAll:'Brands & stores in this edition',brandsIn:'Brands in ',novo:'NEW',escolha:"⭐ Juno's pick",codeLabel:'Code',copyCode:'Copy code',copySku:'Copy SKU',copiedFlash:'✓ Copied!',copiedStatus:'Copied!',copyManual:'Select and copy it manually: ',howPrefix:'How to redeem: ',howFallback:'See the offer for how to redeem',validUntil:'Valid until ',expires48:'Expires within 48h',expired:'Expired',myList:'My list',myListEmpty:'Your list is empty — tap + My list on the deals you want to save.',copyMyList:'Copy my list',clear:'Clear',addMine:'+ My list',inMine:'✓ In my list',join:'Get it on WhatsApp',shareBtn:'Share on WhatsApp',copyLink:'Copy link',shareNative:'Share',productsTitle:'Featured products',invite:'Cupons do Dia · U.S. deals in English. ',notice:'Deals verified against the official and community sources shown; aggregator codes should be tested at checkout. New editions on Mondays, Wednesdays and Fridays.',backOffers:'← Back to deals',details:'Details',tfProdutos:'Products',tfServicos:'Services',tfOnline:'Online in the US',tfLocal:'Central Florida',emptyServicos:'No services published yet. Clear the filter to see the product deals in this edition.',seeHow:'See how to redeem: ',onlineWord:'Online',startsBadge:'Starts on ',expiredBadge:'Expired deal',sponsored:'Sponsored',draftBadge:'DRAFT — TEST',detChannel:'Channel',detStarts:'Starts',detValid:'Valid until',detRules:'Terms',detMin:'Minimum purchase',detWhere:'Where it applies',detSource:'Source',srcOficial:'Official source',srcAgregador:'Aggregator code',srcComunidade:'Community report',srcParceiro:'Partner',verifiedOn:'checked on',howTitle:'How to use',locTbc:'Location to be confirmed',saiuEdicao:'No longer in this edition',unavailableTitle:'Offer unavailable',unavailableText:"We couldn't find this offer — it may have left this edition or the link may be incomplete. See the current deals below.",seeCurrent:'View current deals',demoBadge:'DEMO — not a real offer',funcionouBtn:'✅ It worked for me',funcionouThanks:'Thanks for the feedback!',funcionouMarked:'✓ You marked that it worked',reportBtn:'⚠️ Report a problem',feedbackNote:'Each report is your own contribution, recorded together with this offer and today\'s date. We do not show any public count.',pennyUnit:'Store/city',pennyReportDate:'Report date',pennyAvail:'Availability to be confirmed',reportMsgHead:'Hi! I want to report a problem with a Cupons do Dia offer:',removeMine:'Remove',pennyWarn:'Penny find: this is a community report — confirm the price and stock at the store before you go.',redeemStore:'View deal at the store',redeemCode:'Copy coupon',redeemService:'Book with the business',affiliateNote:'We may earn a commission if you buy through this link',suggestTitle:'Current deals you may like',advLink:'Advertise your deal',noResultsFor:"We couldn't find offers for '{term}'",clearFilters:'Clear filters',relatedTitle:'Related offers',wantFind:'I want to find this deal',reqTermLabel:'Search deals',reqCityLabel:'City (optional)',reqSend:'Send request via WhatsApp',reqNote:'The request opens in your WhatsApp — just tap send. That way it reaches us and joins the monitoring queue.',reqOpened:'We opened WhatsApp so you can finish sending.',reqMsgHead:'🛍️ Cupons do Dia — I want to find a deal',reqMsgSearch:'Search: ',reqMsgCity:'City: ',custoTpl:'Get {qtd} for {total} · approx. {unit} each',fixedTitle:'Featured pages',fixedPublix:'Publix deals',fixedBeleza:'Beauty coupons in the US',fixedServicos:'Discount services in Orlando',activeOne:'active offer',activeMany:'active offers',cadence:'Updated daily · Full edition Mon · Wed · Fri',versionStamp:'Edition of {data} · updated at {hora}',refreshBtn:'↻ Refresh page',upToDate:"You're already on the latest version ✓"}
+  pt:{edition:'Sexta-feira, 27 de novembro de 2026 · Black Friday',updatedSuffix:' · atualizado às ' + ATUALIZADO_HORA,updateBanner:'🆕 Nova edição disponível — toque pra atualizar',title:'Cupons em destaque',intro:'Destaques da edição — toque no cupom e vá direto à loja.',lead:'Destaque da edição',feature:'30% OFF extra na Nike',detail:'Nike · código CYBER até 29/11',storeGo:'Ver na loja',queroTitle:'📲 Receba os Cupons no seu WhatsApp',queroText:'Toda seg, qua e sex, a edição nova no seu WhatsApp. É grátis.',queroBtn:'QUERO RECEBER OS CUPONS',searchLabel:'Buscar ofertas',searchPlaceholder:'Loja, oferta, código ou SKU',all:'Todas',allSub:'A edição completa de hoje',pennySub:'Produtos a US$ 0,01 relatados pela comunidade',grpEat:'Comer e beber',grpFashion:'Moda e beleza',grpHome:'Casa e tech',grpOut:'Sair e viver',heroPrice:'de {de} por {por}',heading:'Ofertas da edição',countOne:'oferta',countMany:'ofertas',brandOne:'marca',brandMany:'marcas',typeLabel:'Tipo e alcance',tipoLabel:'Tipo',canalLabel:'Canal',locLabel:'Localização',allTipo:'Todos',allCanal:'Todos',allLoc:'Todas',canalOnline:'Online',canalPresencial:'Presencial',canalApp:'Somente no app',locCentral:'Central Florida',locOnlineUS:'Online nos EUA',quickLabel:'Busca rápida',qfToday:'Vence hoje',qfCode:'Com código',qfSort:'Maior % anunciado',noResults:'Nenhuma oferta encontrada. Experimente outra categoria ou termo.',noBrands:'Nenhuma marca neste segmento.',brandsAll:'Marcas e lojas da edição',brandsIn:'Marcas em ',novo:'NOVO',escolha:'⭐ Escolha da Juno',codeLabel:'Código',copyCode:'Copiar código',copySku:'Copiar sku',copiedFlash:'✓ Copiado!',copiedStatus:'Copiado!',copyManual:'Selecione e copie manualmente: ',howPrefix:'Como resgatar: ',howFallback:'Consulte a oferta para resgatar',validUntil:'Válido até ',expires48:'Vence em até 48h',expired:'Expirada',myList:'Minha lista',myListEmpty:'Sua lista está vazia — toque em + Minha lista nas ofertas que quiser guardar.',copyMyList:'Copiar minha lista',clear:'Limpar',addMine:'+ Minha lista',inMine:'✓ Na minha lista',join:'Receber no WhatsApp',shareBtn:'Compartilhar no WhatsApp',copyLink:'Copiar link',shareNative:'Compartilhar',productsTitle:'Produtos em destaque',invite:'Cupons do Dia · ofertas dos EUA em português. ',notice:'Ofertas verificadas nas fontes oficiais e comunitárias indicadas; códigos de agregador devem ser testados no checkout. Edições às segundas, quartas e sextas.',backOffers:'← Voltar às ofertas',segBack:'← Voltar',details:'Detalhes',tfProdutos:'Produtos',tfServicos:'Serviços',tfOnline:'Online nos EUA',tfLocal:'Central Florida',emptyServicos:'Nenhum serviço publicado por enquanto. Limpe o filtro para ver as ofertas de produtos da edição.',seeHow:'Veja como resgatar: ',onlineWord:'Online',startsBadge:'Começa em ',expiredBadge:'Oferta expirada',sponsored:'Patrocinado',draftBadge:'RASCUNHO — TESTE',detChannel:'Canal',detStarts:'Início',detValid:'Validade',detRules:'Condições',detMin:'Compra mínima',detWhere:'Onde vale',detSource:'Fonte',srcOficial:'Fonte oficial',srcAgregador:'Código de agregador',srcComunidade:'Relato da comunidade',srcParceiro:'Parceiro',verifiedOn:'conferido em',howTitle:'Como usar',locTbc:'Localidade a confirmar',saiuEdicao:'Saiu da edição',unavailableTitle:'Oferta indisponível',unavailableText:'Não encontramos esta oferta — ela pode ter saído da edição ou o link pode estar incompleto. Veja as ofertas vigentes abaixo.',seeCurrent:'Ver ofertas vigentes',demoBadge:'DEMONSTRAÇÃO — não é uma oferta real',funcionouBtn:'✅ Funcionou para mim',funcionouThanks:'Obrigado pelo retorno!',funcionouMarked:'✓ Você marcou que funcionou',reportBtn:'⚠️ Reportar problema',feedbackNote:'Cada retorno é uma contribuição sua, registrada junto com esta oferta e a data de hoje. Não exibimos nenhuma contagem pública.',pennyUnit:'Unidade/cidade',pennyReportDate:'Data do relato',pennyAvail:'Disponibilidade a confirmar',reportMsgHead:'Olá! Quero reportar um problema em uma oferta do Cupons do Dia:',removeMine:'Remover',pennyWarn:'Achado Penny: é um relato da comunidade — confirme o preço e o estoque na unidade antes de sair de casa.',redeemStore:'Ver oferta na loja',redeemCode:'Copiar cupom',redeemService:'Agendar com a empresa',affiliateNote:'Podemos receber comissão se você comprar por este link',suggestTitle:'Ofertas vigentes que podem te interessar',advLink:'Anuncie sua oferta',noResultsFor:"Não encontramos ofertas para '{termo}'",clearFilters:'Limpar filtros',relatedTitle:'Ofertas relacionadas',wantFind:'Quero encontrar essa oferta',reqTermLabel:'Buscar ofertas',reqCityLabel:'Cidade (opcional)',reqSend:'Enviar pedido pelo WhatsApp',reqNote:'O pedido abre no seu WhatsApp — é só tocar em enviar. Assim ele chega pra gente e entra na fila de monitoramento.',reqOpened:'Abrimos o WhatsApp pra você concluir o envio.',reqMsgHead:'🛍️ Cupons do Dia — quero encontrar uma oferta',reqMsgSearch:'Busca: ',reqMsgCity:'Cidade: ',custoTpl:'Leve {qtd} por {total} · aprox. {unit} por unidade',fixedTitle:'Páginas fixas',fixedPublix:'Ofertas do Publix',fixedBeleza:'Cupons de beleza nos EUA',fixedServicos:'Serviços com desconto em Orlando',activeOne:'oferta ativa',activeMany:'ofertas ativas',cadence:'Atualizado todo dia · Edição completa seg · qua · sex',versionStamp:'Edição de {data} · atualizado às {hora}',refreshBtn:'↻ Atualizar página',upToDate:'Você já está na versão mais recente ✓'},
+  es:{edition:'Viernes, 27 de noviembre de 2026 · Black Friday',updatedSuffix:' · actualizado a las ' + ATUALIZADO_HORA,updateBanner:'🆕 Nueva edición disponible — toca para actualizar',title:'Cupones destacados',intro:'Destacados de la edición — toca el cupón y ve directo a la tienda.',lead:'Destacado de la edición',feature:'30% OFF extra en Nike',detail:'Nike · código CYBER hasta el 29/11',storeGo:'Ver en la tienda',queroTitle:'📲 Recibe los Cupones en tu WhatsApp',queroText:'Cada lun, mié y vie, la edición nueva en tu WhatsApp. Es gratis.',queroBtn:'QUIERO RECIBIR LOS CUPONES',searchLabel:'Buscar ofertas',searchPlaceholder:'Tienda, oferta, código o SKU',all:'Todas',allSub:'La edición completa de hoy',pennySub:'Productos a US$ 0,01 reportados por la comunidad',grpEat:'Comer y beber',grpFashion:'Moda y belleza',grpHome:'Casa y tech',grpOut:'Salir y vivir',heroPrice:'de {de} a {por}',heading:'Ofertas de la edición',countOne:'oferta',countMany:'ofertas',brandOne:'marca',brandMany:'marcas',typeLabel:'Tipo y alcance',tipoLabel:'Tipo',canalLabel:'Canal',locLabel:'Ubicación',allTipo:'Todos',allCanal:'Todos',allLoc:'Todas',canalOnline:'En línea',canalPresencial:'Presencial',canalApp:'Solo en la app',locCentral:'Florida Central',locOnlineUS:'Online en EE. UU.',quickLabel:'Búsqueda rápida',qfToday:'Vence hoy',qfCode:'Con código',qfSort:'Mayor % anunciado',noResults:'No se encontraron ofertas. Prueba con otra categoría o término de búsqueda.',noBrands:'Ninguna marca en este segmento.',brandsAll:'Marcas y tiendas de la edición',brandsIn:'Marcas en ',novo:'NUEVO',escolha:'⭐ Elección de Juno',codeLabel:'Código',copyCode:'Copiar código',copySku:'Copiar SKU',copiedFlash:'✓ ¡Copiado!',copiedStatus:'¡Copiado!',copyManual:'Selecciona y copia manualmente: ',howPrefix:'Cómo canjear: ',howFallback:'Consulta la oferta para canjear',validUntil:'Válido hasta el ',expires48:'Vence en 48 h o menos',expired:'Expirada',myList:'Mi lista',myListEmpty:'Tu lista está vacía — toca + Mi lista en las ofertas que quieras guardar.',copyMyList:'Copiar mi lista',clear:'Borrar',addMine:'+ Mi lista',inMine:'✓ En mi lista',join:'Recibir por WhatsApp',shareBtn:'Compartir por WhatsApp',copyLink:'Copiar enlace',shareNative:'Compartir',productsTitle:'Productos destacados',invite:'Cupons do Dia · ofertas de EE. UU. en español. ',notice:'Ofertas verificadas en las fuentes oficiales y comunitarias indicadas; los códigos de agregador deben probarse al pagar. Ediciones los lunes, miércoles y viernes.',backOffers:'← Volver a las ofertas',segBack:'← Volver',details:'Detalles',tfProdutos:'Productos',tfServicos:'Servicios',tfOnline:'Online en EE. UU.',tfLocal:'Florida Central',emptyServicos:'Todavía no hay servicios publicados. Quita el filtro para ver las ofertas de productos de la edición.',seeHow:'Mira cómo canjear: ',onlineWord:'En línea',startsBadge:'Empieza el ',expiredBadge:'Oferta vencida',sponsored:'Patrocinado',draftBadge:'BORRADOR — PRUEBA',detChannel:'Canal',detStarts:'Inicio',detValid:'Vigencia',detRules:'Condiciones',detMin:'Compra mínima',detWhere:'Dónde aplica',detSource:'Fuente',srcOficial:'Fuente oficial',srcAgregador:'Código de agregador',srcComunidade:'Reporte de la comunidad',srcParceiro:'Socio',verifiedOn:'verificado el',howTitle:'Cómo usar',locTbc:'Ubicación por confirmar',saiuEdicao:'Salió de la edición',unavailableTitle:'Oferta no disponible',unavailableText:'No encontramos esta oferta — puede haber salido de la edición o el enlace puede estar incompleto. Mira las ofertas vigentes abajo.',seeCurrent:'Ver ofertas vigentes',demoBadge:'DEMOSTRACIÓN — no es una oferta real',funcionouBtn:'✅ Me funcionó',funcionouThanks:'¡Gracias por tu comentario!',funcionouMarked:'✓ Marcaste que te funcionó',reportBtn:'⚠️ Reportar un problema',feedbackNote:'Cada comentario es una contribución tuya, registrada junto con esta oferta y la fecha de hoy. No mostramos ningún conteo público.',pennyUnit:'Tienda/ciudad',pennyReportDate:'Fecha del reporte',pennyAvail:'Disponibilidad por confirmar',reportMsgHead:'¡Hola! Quiero reportar un problema en una oferta de Cupons do Dia:',removeMine:'Quitar',pennyWarn:'Hallazgo Penny: es un reporte de la comunidad — confirma el precio y el stock en la tienda antes de salir de casa.',redeemStore:'Ver la oferta en la tienda',redeemCode:'Copiar cupón',redeemService:'Agendar con la empresa',affiliateNote:'Podemos recibir una comisión si compras a través de este enlace',suggestTitle:'Ofertas vigentes que te pueden interesar',advLink:'Anuncia tu oferta',noResultsFor:"No encontramos ofertas para '{termo}'",clearFilters:'Borrar filtros',relatedTitle:'Ofertas relacionadas',wantFind:'Quiero encontrar esta oferta',reqTermLabel:'Buscar ofertas',reqCityLabel:'Ciudad (opcional)',reqSend:'Enviar pedido por WhatsApp',reqNote:'El pedido se abre en tu WhatsApp — solo tienes que tocar enviar. Así nos llega y entra en la fila de seguimiento.',reqOpened:'Abrimos WhatsApp para que completes el envío.',reqMsgHead:'🛍️ Cupons do Dia — quiero encontrar una oferta',reqMsgSearch:'Búsqueda: ',reqMsgCity:'Ciudad: ',custoTpl:'Lleva {qtd} por {total} · aprox. {unit} por unidad',fixedTitle:'Páginas fijas',fixedPublix:'Ofertas de Publix',fixedBeleza:'Cupones de belleza en EE. UU.',fixedServicos:'Servicios con descuento en Orlando',activeOne:'oferta activa',activeMany:'ofertas activas',cadence:'Actualizado todos los días · Edición completa lun · mié · vie',versionStamp:'Edición del {data} · actualizado a las {hora}',refreshBtn:'↻ Actualizar página',upToDate:'Ya tienes la versión más reciente ✓'},
+  en:{edition:'Friday, November 27, 2026 · Black Friday',updatedSuffix:' · updated at ' + ATUALIZADO_HORA,updateBanner:'🆕 New edition available — tap to update',title:'Featured coupons',intro:"This edition's highlights — tap a coupon to go straight to the store.",lead:'Edition highlight',feature:'Extra 30% OFF at Nike',detail:'Nike · code CYBER until 11/29',storeGo:'View at store',queroTitle:'📲 Get the Coupons on your WhatsApp',queroText:"Every Mon, Wed and Fri, the new edition on your WhatsApp. It's free.",queroBtn:'I WANT THE COUPONS',searchLabel:'Search deals',searchPlaceholder:'Store, deal, code or SKU',all:'All',allSub:"Today's full edition",pennySub:'Products for US$ 0.01 reported by the community',grpEat:'Eat & drink',grpFashion:'Fashion & beauty',grpHome:'Home & tech',grpOut:'Out & about',heroPrice:'from {de} to {por}',heading:'Deals in this edition',countOne:'deal',countMany:'deals',brandOne:'brand',brandMany:'brands',typeLabel:'Type & reach',tipoLabel:'Type',canalLabel:'Channel',locLabel:'Location',allTipo:'All',allCanal:'All',allLoc:'All',canalOnline:'Online',canalPresencial:'In person',canalApp:'App only',locCentral:'Central Florida',locOnlineUS:'Online in the US',quickLabel:'Quick filters',qfToday:'Expires today',qfCode:'With code',qfSort:'Highest advertised %',noResults:'No deals found. Try another category or search term.',noBrands:'No brands in this segment.',brandsAll:'Brands & stores in this edition',brandsIn:'Brands in ',novo:'NEW',escolha:"⭐ Juno's pick",codeLabel:'Code',copyCode:'Copy code',copySku:'Copy SKU',copiedFlash:'✓ Copied!',copiedStatus:'Copied!',copyManual:'Select and copy it manually: ',howPrefix:'How to redeem: ',howFallback:'See the offer for how to redeem',validUntil:'Valid until ',expires48:'Expires within 48h',expired:'Expired',myList:'My list',myListEmpty:'Your list is empty — tap + My list on the deals you want to save.',copyMyList:'Copy my list',clear:'Clear',addMine:'+ My list',inMine:'✓ In my list',join:'Get it on WhatsApp',shareBtn:'Share on WhatsApp',copyLink:'Copy link',shareNative:'Share',productsTitle:'Featured products',invite:'Cupons do Dia · U.S. deals in English. ',notice:'Deals verified against the official and community sources shown; aggregator codes should be tested at checkout. New editions on Mondays, Wednesdays and Fridays.',backOffers:'← Back to deals',segBack:'← Back',details:'Details',tfProdutos:'Products',tfServicos:'Services',tfOnline:'Online in the US',tfLocal:'Central Florida',emptyServicos:'No services published yet. Clear the filter to see the product deals in this edition.',seeHow:'See how to redeem: ',onlineWord:'Online',startsBadge:'Starts on ',expiredBadge:'Expired deal',sponsored:'Sponsored',draftBadge:'DRAFT — TEST',detChannel:'Channel',detStarts:'Starts',detValid:'Valid until',detRules:'Terms',detMin:'Minimum purchase',detWhere:'Where it applies',detSource:'Source',srcOficial:'Official source',srcAgregador:'Aggregator code',srcComunidade:'Community report',srcParceiro:'Partner',verifiedOn:'checked on',howTitle:'How to use',locTbc:'Location to be confirmed',saiuEdicao:'No longer in this edition',unavailableTitle:'Offer unavailable',unavailableText:"We couldn't find this offer — it may have left this edition or the link may be incomplete. See the current deals below.",seeCurrent:'View current deals',demoBadge:'DEMO — not a real offer',funcionouBtn:'✅ It worked for me',funcionouThanks:'Thanks for the feedback!',funcionouMarked:'✓ You marked that it worked',reportBtn:'⚠️ Report a problem',feedbackNote:'Each report is your own contribution, recorded together with this offer and today\'s date. We do not show any public count.',pennyUnit:'Store/city',pennyReportDate:'Report date',pennyAvail:'Availability to be confirmed',reportMsgHead:'Hi! I want to report a problem with a Cupons do Dia offer:',removeMine:'Remove',pennyWarn:'Penny find: this is a community report — confirm the price and stock at the store before you go.',redeemStore:'View deal at the store',redeemCode:'Copy coupon',redeemService:'Book with the business',affiliateNote:'We may earn a commission if you buy through this link',suggestTitle:'Current deals you may like',advLink:'Advertise your deal',noResultsFor:"We couldn't find offers for '{term}'",clearFilters:'Clear filters',relatedTitle:'Related offers',wantFind:'I want to find this deal',reqTermLabel:'Search deals',reqCityLabel:'City (optional)',reqSend:'Send request via WhatsApp',reqNote:'The request opens in your WhatsApp — just tap send. That way it reaches us and joins the monitoring queue.',reqOpened:'We opened WhatsApp so you can finish sending.',reqMsgHead:'🛍️ Cupons do Dia — I want to find a deal',reqMsgSearch:'Search: ',reqMsgCity:'City: ',custoTpl:'Get {qtd} for {total} · approx. {unit} each',fixedTitle:'Featured pages',fixedPublix:'Publix deals',fixedBeleza:'Beauty coupons in the US',fixedServicos:'Discount services in Orlando',activeOne:'active offer',activeMany:'active offers',cadence:'Updated daily · Full edition Mon · Wed · Fri',versionStamp:'Edition of {data} · updated at {hora}',refreshBtn:'↻ Refresh page',upToDate:"You're already on the latest version ✓"}
  };
  const CATS = {'Supermercado':['Supermercado','Supermercado','Grocery'],'Restaurantes':['Restaurantes','Restaurantes','Restaurants'],'Moda e acessórios':['Moda e acessórios','Moda y accesorios','Fashion & accessories'],'Casa e eletrônicos':['Casa e eletrônicos','Hogar y electrónica','Home & electronics'],'Marketplaces':['Marketplaces','Marketplaces','Marketplaces'],'Beleza':['Beleza','Belleza','Beauty'],'Serviços':['Serviços','Servicios','Services'],'Achados Penny':['Achados Penny','Hallazgos Penny','Penny finds'],'Automotivo':['Automotivo','Automotriz','Automotive'],'Casa e Limpeza':['Casa e Limpeza','Hogar y limpieza','Home & cleaning'],'Atrações':['Atrações','Atracciones','Attractions'],'Atrações e lazer':['Atrações e lazer','Atracciones y ocio','Attractions & leisure'],'Academias':['Academias','Gimnasios','Gyms'],'Perfumes':['Perfumes','Perfumes','Fragrances'],'Pets':['Pets','Mascotas','Pets'],'Pizzarias':['Pizzarias','Pizzerías','Pizzerias'],'Churrascarias':['Churrascarias','Asadores brasileños','Brazilian steakhouses'],'Joias e relógios':['Joias e relógios','Joyas y relojes','Jewelry & watches'],'Farmácia e cuidados pessoais':['Farmácia e cuidados pessoais','Farmacia y cuidado personal','Pharmacy & personal care']};
  const CHANNELS = {'Ambos':['Ambos','Ambos','Both'],'Loja física':['Loja física','Tienda física','In store'],'Loja física e app':['Loja física e app','Tienda física y app','In store & app'],'Online e loja física':['Online e loja física','En línea y tienda física','Online & in store'],'Online':['Online','En línea','Online'],'App 7NOW':['App 7NOW','App 7NOW','App 7NOW'],'App e online':['App e online','App y en línea','App & online'],'Site e app':['Site e app','Sitio web y app','Website & app'],'Checkout online':['Checkout online','Pago en línea','Online checkout'],'Loja e online':['Loja e online','Tienda y en línea','In store & online'],'App e loja':['App e loja','App y tienda','App & store']};
@@ -1518,6 +1522,7 @@ gtag('config', 'G-E3JN17HCQ4');
   quickToday = false;
   quickCode = false;
   quickSort = false;
+  if (view === 'segment') { segPushed = false; showView('home'); try { history.replaceState({view:'home'},'',homeUrl()); } catch {} }
   buildFilters();
   buildFacetFilters();
   buildQuickFilters();
@@ -1616,6 +1621,7 @@ gtag('config', 'G-E3JN17HCQ4');
   if(!rows.length) renderEmptyState(get('search').value.trim());
   else clearTimeout(noResultTimer);
   get('count').textContent = rows.length + ' ' + (rows.length === 1 ? t.countOne : t.countMany) + ' · ' + brandCount + ' ' + (brandCount === 1 ? t.brandOne : t.brandMany);
+  if (view === 'segment') { renderSegmentHead(); get('segview-count').textContent = rows.length + ' ' + (rows.length === 1 ? t.countOne : t.countMany); }
   for(const button of get('filters').querySelectorAll('button[data-cat]')) button.setAttribute('aria-pressed',String(button.dataset.cat===selected));
   updateCatCounts();
   updateQuickCounts();
@@ -1644,7 +1650,7 @@ gtag('config', 'G-E3JN17HCQ4');
   txt.append(node('span',subText,'seg-sub'));
   button.append(txt);
   segCountPill(button, name);
-  button.onclick = () => { selected = name; render(); };
+  button.onclick = () => { if (name === 'Todas') exitSegment(); else openSegment(name, true); };
   return button;
  }
  function segCard(name, bg) {
@@ -1657,7 +1663,7 @@ gtag('config', 'G-E3JN17HCQ4');
   if (icon) { const ic = node('span',icon,'seg-ic'); ic.setAttribute('aria-hidden','true'); button.append(ic); }
   button.append(node('span',catName(name),'seg-name'));
   segCountPill(button, name);
-  button.onclick = () => { selected = name; render(); };
+  button.onclick = () => { if (name === 'Todas') exitSegment(); else openSegment(name, true); };
   return button;
  }
  function buildFilters() {
@@ -1860,8 +1866,12 @@ gtag('config', 'G-E3JN17HCQ4');
  let currentOffer = null;
  function showView(name) {
   view = name;
-  get('home').hidden = name !== 'home';
+  get('home').hidden = name === 'offer';
   get('offer-view').hidden = name !== 'offer';
+  get('home').classList.toggle('seg-mode', name === 'segment');
+  get('segview').hidden = name !== 'segment';
+  const segHeadEl = root.querySelector('.seg-head');
+  if (segHeadEl) segHeadEl.hidden = name === 'segment';
   window.scrollTo(0,0);
  }
  function suggestionsFor(offer, count) {
@@ -1901,6 +1911,8 @@ gtag('config', 'G-E3JN17HCQ4');
  }
  // Navegação com histórico: abrir a visão individual registra ?oferta={id} no histórico (preservando as UTMs do link compartilhado) junto com o estado da lista (segmento, busca, filtros tipo/canal/localização, busca rápida e rolagem); o Voltar do navegador restaura tudo.
  let navPushed = false;
+ let segPushed = false;
+ let offerReturnSeg = null;
  function listSnapshot() {
   return {selected:selected, search:get('search').value, filterTipo:filterTipo, filterCanal:filterCanal, filterLoc:filterLoc, quickToday:quickToday, quickCode:quickCode, quickSort:quickSort, scrollY:window.scrollY || 0};
  }
@@ -1929,7 +1941,72 @@ gtag('config', 'G-E3JN17HCQ4');
    return location.pathname + '?' + params.toString();
   } catch { return '?oferta=' + id; }
  }
+ function segmentoUrl(name) {
+  try {
+   const params = new URLSearchParams(location.search);
+   params.delete('oferta');
+   params.delete('segmento');
+   const rest = params.toString();
+   return location.pathname + '?' + (rest ? rest + '&' : '') + 'segmento=' + encodeURIComponent(name);
+  } catch { return '?segmento=' + encodeURIComponent(name); }
+ }
+ function homeUrl() {
+  try {
+   const params = new URLSearchParams(location.search);
+   params.delete('oferta');
+   params.delete('segmento');
+   const qs = params.toString();
+   return location.pathname + (qs ? '?' + qs : '');
+  } catch { return location.pathname; }
+ }
+ function renderSegmentHead() {
+  const t = UI[lang];
+  get('segview-back').textContent = t.segBack;
+  const icon = catIcon(selected);
+  const iconEl = get('segview-icon');
+  iconEl.textContent = icon;
+  iconEl.hidden = !icon;
+  get('segview-title').textContent = catName(selected);
+  const sub = get('segview-sub');
+  if (selected === 'Achados Penny') { sub.textContent = t.pennySub; sub.hidden = false; }
+  else sub.hidden = true;
+ }
+ function applyListVars(snap) {
+  if (!snap) return;
+  get('search').value = snap.search || '';
+  filterTipo = snap.filterTipo || '';
+  filterCanal = snap.filterCanal || '';
+  filterLoc = snap.filterLoc || '';
+  quickToday = !!snap.quickToday;
+  quickCode = !!snap.quickCode;
+  quickSort = !!snap.quickSort;
+ }
+ function openSegment(name, push) {
+  if (!CATS[name]) return;
+  if (view === 'segment' && selected === name) { window.scrollTo(0,0); return; }
+  if (push && view === 'home') { try { history.replaceState({view:'home', list:listSnapshot()},'',homeUrl()); } catch {} }
+  selected = name;
+  currentOffer = null;
+  unavailableId = null;
+  showView('segment');
+  renderSegmentHead();
+  render();
+  registrarEvento('ver_segmento', null, {segmento:name});
+  if (push) { try { history.pushState({view:'segment', segmento:name, list:listSnapshot()},'',segmentoUrl(name)); segPushed = true; } catch {} }
+ }
+ function exitSegment() {
+  if (view === 'home' && selected === 'Todas') { render(); return; }
+  selected = 'Todas';
+  segPushed = false;
+  offerReturnSeg = null;
+  showView('home');
+  render();
+  try { history.replaceState({view:'home', list:listSnapshot()},'',homeUrl()); } catch {}
+ }
  function openOffer(id, push, opts) {
+  if (view === 'segment') offerReturnSeg = selected;
+  else if (view === 'home') offerReturnSeg = null;
+  if (push && view === 'segment') { try { history.replaceState({view:'segment', segmento:selected, list:listSnapshot()},'',segmentoUrl(selected)); } catch {} }
   const snap = push ? listSnapshot() : null;
   const offer = offerById.get(id);
   if (!offer) {
@@ -1948,6 +2025,14 @@ gtag('config', 'G-E3JN17HCQ4');
  function goHome() {
   currentOffer = null;
   unavailableId = null;
+  if (offerReturnSeg && CATS[offerReturnSeg]) {
+   selected = offerReturnSeg;
+   showView('segment');
+   renderSegmentHead();
+   render();
+   try { history.replaceState({view:'segment', segmento:offerReturnSeg, list:listSnapshot()},'',segmentoUrl(offerReturnSeg)); } catch {}
+   return;
+  }
   showView('home');
   try { const params = new URLSearchParams(location.search); params.delete('oferta'); const qs = params.toString(); history.replaceState({view:'home'},'',location.pathname + (qs ? '?' + qs : '')); } catch {}
  }
@@ -1955,6 +2040,7 @@ gtag('config', 'G-E3JN17HCQ4');
   if (navPushed) { try { history.back(); return; } catch {} }
   goHome();
  }
+ get('segview-back').onclick = () => { if (segPushed) { try { history.back(); return; } catch {} } exitSegment(); };
  window.addEventListener('popstate', event => {
   const state = event.state;
   navPushed = false;
@@ -1964,6 +2050,49 @@ gtag('config', 'G-E3JN17HCQ4');
    else renderUnavailableView(state.id);
    return;
   }
+  if (state && state.view === 'segment' && state.segmento && CATS[state.segmento]) {
+   currentOffer = null;
+   unavailableId = null;
+   applyListVars(state.list);
+   selected = state.segmento;
+   buildFilters();
+   buildFacetFilters();
+   buildQuickFilters();
+   showView('segment');
+   renderSegmentHead();
+   render();
+   return;
+  }
+  if (!state) {
+   let segParam = null;
+   try { segParam = new URLSearchParams(location.search).get('segmento'); } catch {}
+   if (segParam && CATS[segParam]) {
+    currentOffer = null;
+    unavailableId = null;
+    segPushed = false;
+    selected = segParam;
+    buildFilters();
+    buildFacetFilters();
+    buildQuickFilters();
+    showView('segment');
+    renderSegmentHead();
+    render();
+    return;
+   }
+   if (view === 'segment') {
+    segPushed = false;
+    currentOffer = null;
+    unavailableId = null;
+    selected = 'Todas';
+    buildFilters();
+    buildFacetFilters();
+    buildQuickFilters();
+    showView('home');
+    render();
+    return;
+   }
+  }
+  segPushed = false;
   currentOffer = null;
   unavailableId = null;
   restoreList(state && state.list ? state.list : null);
@@ -2214,6 +2343,7 @@ gtag('config', 'G-E3JN17HCQ4');
  startHeroTimer();
  const initialOffer = new URLSearchParams(location.search).get('oferta');
  if (initialOffer) openOffer(initialOffer, false, {fromLink:true});
+ else { const initialSeg = new URLSearchParams(location.search).get('segmento'); if (initialSeg && CATS[initialSeg]) openSegment(initialSeg, false); }
 })();
 </script>
 </body>
