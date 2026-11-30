@@ -461,152 +461,110 @@
       /* Ofertas vigentes de beleza da edição atual.
          Nomes de loja, preços, datas e links nunca mudam entre idiomas. */
       var OFFERS = [
-        {
-          id: 'ulta-21-days',
-          store: 'Ulta Beauty',
-          initials: 'UB',
-          novo: true,
-          benefit: {
-            pt: '21 Days of Beauty: até 40% OFF',
-            es: '21 Days of Beauty: hasta 40% OFF',
-            en: '21 Days of Beauty: up to 40% off'
-          },
-          description: {
-            pt: 'O evento 21 Days of Beauty traz ofertas de beleza selecionadas com até 40% de desconto.',
-            es: 'El evento 21 Days of Beauty trae ofertas de belleza seleccionadas con hasta 40% de descuento.',
-            en: 'The 21 Days of Beauty event brings selected beauty deals at up to 40% off.'
-          },
-          howTo: {
-            pt: 'Preço promocional e ofertas da loja',
-            es: 'Precio promocional y ofertas de la tienda',
-            en: 'Promotional price and store offers'
-          },
-          channel: {
-            pt: 'Online e loja física',
-            es: 'En línea y en tienda física',
-            en: 'Online and in-store'
-          },
-          validDate: '2026-12-18',
-          checkedDate: '27/11/2026',
-          url: 'https://www.ulta.com/promotion/coupon'
-        },
-        {
-          id: 'mac-giftsets25',
-          store: 'MAC Cosmetics',
-          initials: 'MAC',
-          novo: true,
-          benefit: {
-            pt: '25% OFF em gift sets',
-            es: '25% OFF en gift sets',
-            en: '25% off gift sets'
-          },
-          description: {
-            pt: 'Kits presenteáveis (gift sets) com 25% de desconto usando o código GIFTSETS25.',
-            es: 'Sets de regalo (gift sets) con 25% de descuento usando el código GIFTSETS25.',
-            en: 'Gift sets at 25% off with code GIFTSETS25.'
-          },
-          howTo: {
-            pt: 'Use o código GIFTSETS25 ao finalizar a compra',
-            es: 'Usa el código GIFTSETS25 al finalizar la compra',
-            en: 'Use code GIFTSETS25 at checkout'
-          },
-          channel: {
-            pt: 'Online',
-            es: 'En línea',
-            en: 'Online'
-          },
-          validDate: null,
-          checkedDate: '27/11/2026',
-          url: 'https://www.maccosmetics.com'
-        },
-        {
-          id: 'sephora-black-friday',
-          store: 'Sephora',
-          initials: 'SE',
-          novo: true,
-          benefit: {
-            pt: 'Black Friday: até 50% OFF',
-            es: 'Black Friday: hasta 50% OFF',
-            en: 'Black Friday: up to 50% off'
-          },
-          description: {
-            pt: 'Seleção de Black Friday em beleza e cosméticos com até 50% de desconto.',
-            es: 'Selección de Black Friday en belleza y cosméticos con hasta 50% de descuento.',
-            en: 'Black Friday selection of beauty and cosmetics at up to 50% off.'
-          },
-          howTo: {
-            pt: 'Preço promocional e ofertas da loja',
-            es: 'Precio promocional y ofertas de la tienda',
-            en: 'Promotional price and store offers'
-          },
-          channel: {
-            pt: 'Online e loja física',
-            es: 'En línea y en tienda física',
-            en: 'Online and in-store'
-          },
-          validDate: null,
-          checkedDate: '27/11/2026',
-          url: 'https://www.sephora.com/sale'
-        },
-        {
-          id: 'elf-sitewide-40',
-          store: 'e.l.f. Cosmetics',
-          initials: 'ELF',
-          novo: true,
-          benefit: {
-            pt: 'Até 40% OFF em todo o site',
-            es: 'Hasta 40% OFF en todo el sitio',
-            en: 'Up to 40% off sitewide'
-          },
-          description: {
-            pt: 'Até 40% de desconto em todo o site (sitewide) da e.l.f. Cosmetics.',
-            es: 'Hasta 40% de descuento en todo el sitio (sitewide) de e.l.f. Cosmetics.',
-            en: 'Up to 40% off across the entire e.l.f. Cosmetics site (sitewide).'
-          },
-          howTo: {
-            pt: 'Preço promocional no site',
-            es: 'Precio promocional en el sitio',
-            en: 'Promotional price on the site'
-          },
-          channel: {
-            pt: 'Online',
-            es: 'En línea',
-            en: 'Online'
-          },
-          validDate: null,
-          checkedDate: '27/11/2026',
-          url: 'https://www.elfcosmetics.com'
-        },
-        {
-          id: 'benefit-30-sitewide',
-          store: 'Benefit Cosmetics',
-          initials: 'BC',
-          novo: true,
-          benefit: {
-            pt: '30% OFF sitewide + frete grátis em US$ 50+',
-            es: '30% OFF en todo el sitio + envío gratis en US$ 50+',
-            en: '30% off sitewide + free shipping on $50+'
-          },
-          description: {
-            pt: '30% de desconto em todo o site e frete grátis em compras a partir de US$ 50. Os códigos do site não valem em boutiques nem em BrowBars.',
-            es: '30% de descuento en todo el sitio y envío gratis en compras desde US$ 50. Los códigos del sitio no aplican en boutiques ni en BrowBars.',
-            en: '30% off sitewide plus free shipping on orders of $50 or more. Site codes do not apply at boutiques or BrowBars.'
-          },
-          howTo: {
-            pt: 'Preço promocional no site',
-            es: 'Precio promocional en el sitio',
-            en: 'Promotional price on the site'
-          },
-          channel: {
-            pt: 'Online',
-            es: 'En línea',
-            en: 'Online'
-          },
-          validDate: null,
-          checkedDate: '27/11/2026',
-          url: 'https://www.benefitcosmetics.com'
-        }
-      ];
+{
+ id: 'ulta-cyber15',
+ store: 'Ulta Beauty',
+ initials: 'UB',
+ novo: true,
+ code: 'CYBER',
+ benefit: { pt: 'US$ 15 OFF em compras de US$ 75+', es: 'US$ 15 de descuento en compras de US$ 75+', en: 'US$ 15 off purchases of US$ 75+' },
+ description: { pt: 'Cyber Monday: US$ 15 OFF em compra qualificada de US$ 75+, incluindo Prestige e fragrâncias, até 01/12 às 1:59am CT.', es: 'Cyber Monday: US$ 15 off en compras calificadas de US$ 75+, incluyendo Prestige y fragancias, hasta el 01/12 a la 1:59am CT.', en: 'Cyber Monday: US$ 15 off a qualifying US$ 75+ purchase, including Prestige and fragrance, through Dec 1 at 1:59 a.m. CT.' },
+ howTo: { pt: 'Use o código CYBER online/no app ou mostre o cupom na loja', es: 'Usa el código CYBER en línea/en la app o muestra el cupón en tienda', en: 'Use code CYBER online/in the app or show the coupon in store' },
+ channel: { pt: 'Online, app e loja física', es: 'En línea, app y tienda', en: 'Online, app and in store' },
+ validDate: '2026-12-01',
+ checkedDate: '30/11/2026',
+ url: 'https://www.ulta.com/promotion/coupon'
+},
+{
+ id: 'mac-cyber40',
+ store: 'MAC Cosmetics',
+ initials: 'MAC',
+ novo: true,
+ benefit: { pt: '40% OFF em todo o site', es: '40% de descuento en todo el sitio', en: '40% off sitewide' },
+ description: { pt: '40% OFF sitewide sem código, até 01/12 às 3:00am EST. Exclui Mini M·A·C, Viva Glam, Good Buys e Holiday Colour Collection.', es: '40% off en todo el sitio sin código, hasta el 01/12 a las 3:00am EST. Excluye Mini M·A·C, Viva Glam, Good Buys y Holiday Colour Collection.', en: '40% off sitewide with no code, through Dec 1 at 3:00 a.m. EST. Excludes Mini M·A·C, Viva Glam, Good Buys and the Holiday Colour Collection.' },
+ howTo: { pt: 'Desconto automático no site', es: 'Descuento automático en el sitio', en: 'Automatic discount on the site' },
+ channel: { pt: 'Online e lojas freestanding', es: 'En línea y tiendas freestanding', en: 'Online and freestanding stores' },
+ validDate: '2026-12-01',
+ checkedDate: '30/11/2026',
+ url: 'https://www.maccosmetics.com/pages/offer-details'
+},
+{
+ id: 'benefit-cybersale',
+ store: 'Benefit Cosmetics',
+ initials: 'BC',
+ novo: true,
+ code: 'CYBERSALE',
+ benefit: { pt: '30% OFF em todo o site', es: '30% de descuento en todo el sitio', en: '30% off sitewide' },
+ description: { pt: '30% OFF com CYBERSALE; membros têm 40% OFF com CYBERVIP. Códigos não valem em boutiques nem BrowBars.', es: '30% off con CYBERSALE; miembros tienen 40% off con CYBERVIP. Los códigos no valen en boutiques ni BrowBars.', en: '30% off with CYBERSALE; members get 40% off with CYBERVIP. Codes are not valid at boutiques or BrowBars.' },
+ howTo: { pt: 'Aplique o código no checkout em benefitcosmetics.com', es: 'Aplica el código al pagar en benefitcosmetics.com', en: 'Apply the code at checkout on benefitcosmetics.com' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ checkedDate: '30/11/2026',
+ url: 'https://www.benefitcosmetics.com/en-us/'
+},
+{
+ id: 'elf-tiered-gifts',
+ store: 'e.l.f. Cosmetics',
+ initials: 'ELF',
+ novo: true,
+ benefit: { pt: 'Brindes escalonados + frete grátis', es: 'Regalos escalonados + envío gratis', en: 'Tiered free gifts + free shipping' },
+ description: { pt: 'Toda compra ganha Lash XTNDR Mascara Mini; US$ 15+ adiciona Glow Reviver Lip Oil; US$ 35+ adiciona pouch; US$ 50+ adiciona kit de skincare. Termina hoje à noite (PT).', es: 'Toda compra gana Lash XTNDR Mascara Mini; US$ 15+ suma Glow Reviver Lip Oil; US$ 35+ suma pouch; US$ 50+ suma kit de skincare. Termina esta noche (PT).', en: 'Every order gets a free Lash XTNDR Mascara Mini; US$ 15+ adds Glow Reviver Lip Oil; US$ 35+ adds a pouch; US$ 50+ adds a skincare kit. Ends tonight (PT).' },
+ howTo: { pt: 'Brindes automáticos conforme o valor da compra', es: 'Regalos automáticos según el valor de la compra', en: 'Automatic gifts by order value' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ validDate: '2026-11-30',
+ checkedDate: '30/11/2026',
+ url: 'https://www.elfcosmetics.com/pages/promotion-details'
+},
+{
+ id: 'nyx-access15',
+ store: 'NYX Professional Makeup',
+ initials: 'NYX',
+ novo: true,
+ benefit: { pt: '15% OFF para membros ACCESS', es: '15% de descuento para miembros ACCESS', en: '15% off for ACCESS members' },
+ description: { pt: 'Membros ACCESS (cadastro grátis) têm 15% OFF sitewide, automático no carrinho, até 01/12 às 11:59pm PST. Exclui lançamentos, sale/final sale e bundles.', es: 'Miembros ACCESS (registro gratis) tienen 15% off en todo el sitio, automático en el carrito, hasta el 01/12 a las 11:59pm PST. Excluye novedades, sale/final sale y bundles.', en: 'ACCESS members (free signup) get 15% off sitewide, automatic in cart, through Dec 1 at 11:59 p.m. PST. Excludes new items, sale/final sale and bundles.' },
+ howTo: { pt: 'Entre na conta ACCESS e o desconto aplica no carrinho', es: 'Inicia sesión en ACCESS y el descuento se aplica en el carrito', en: 'Sign in to ACCESS and the discount applies in cart' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ validDate: '2026-12-01',
+ checkedDate: '30/11/2026',
+ url: 'https://www.nyxcosmetics.com/promotions.html'
+},
+{
+ id: 'lancome-cyber',
+ store: 'Lancôme USA',
+ initials: 'LA',
+ novo: true,
+ benefit: { pt: 'Até 50% OFF em selecionados · 30% OFF no restante', es: 'Hasta 50% de descuento en seleccionados · 30% en el resto', en: 'Up to 50% off select items · 30% off almost everything else' },
+ description: { pt: 'Cyber Monday Celebration: até 50% OFF em itens selecionados e 30% OFF em quase todo o resto, aplicado no checkout. Exclui Advent Calendar e itens Holiday limitados.', es: 'Cyber Monday Celebration: hasta 50% off en artículos seleccionados y 30% off en casi todo el resto, aplicado al pagar. Excluye Advent Calendar y artículos Holiday limitados.', en: 'Cyber Monday Celebration: up to 50% off select items and 30% off almost everything else, applied at checkout. Excludes the Advent Calendar and limited Holiday items.' },
+ howTo: { pt: 'Desconto aplicado no checkout', es: 'Descuento aplicado al pagar', en: 'Discount applied at checkout' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ checkedDate: '30/11/2026',
+ url: 'https://www.lancome-usa.com/special-offers.html'
+},
+{
+ id: 'fragrancenet-45',
+ store: 'FragranceNet',
+ initials: 'FN',
+ novo: true,
+ benefit: { pt: 'US$ 25 OFF em US$ 100+ · US$ 10 OFF em US$ 40+', es: 'US$ 25 de descuento en US$ 100+ · US$ 10 en US$ 40+', en: 'US$ 25 off US$ 100+ · US$ 10 off US$ 40+' },
+ description: { pt: 'Cupons ativados pelo clique na página oficial: US$ 25 OFF em US$ 100+, US$ 10 OFF em US$ 40+ e US$ 5 OFF em US$ 20+. Uso único, não combinável.', es: 'Cupones activados con un clic en la página oficial: US$ 25 off en US$ 100+, US$ 10 off en US$ 40+ y US$ 5 off en US$ 20+. Un solo uso, no combinable.', en: 'Click-activated coupons on the official page: US$ 25 off US$ 100+, US$ 10 off US$ 40+ and US$ 5 off US$ 20+. Single use, not combinable.' },
+ howTo: { pt: 'Ative pelo link da página oficial de cupons', es: 'Activa desde el enlace de la página oficial de cupones', en: 'Activate from the official coupon page link' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ checkedDate: '30/11/2026',
+ url: 'https://www.fragrancenet.com/discount_coupon'
+},
+{
+ id: 'perfumecom-pc1234',
+ store: 'Perfume.com',
+ initials: 'PC',
+ novo: true,
+ code: 'PC1234',
+ benefit: { pt: '10% OFF com código PC1234', es: '10% de descuento con el código PC1234', en: '10% off with code PC1234' },
+ description: { pt: '10% OFF com o código da página oficial de cupons e frete grátis nos EUA em todos os pedidos.', es: '10% off con el código de la página oficial de cupones y envío gratis en EE. UU. en todos los pedidos.', en: '10% off with the code from the official coupon page and free US shipping on all orders.' },
+ howTo: { pt: 'Aplique o código PC1234 no checkout', es: 'Aplica el código PC1234 al pagar', en: 'Apply code PC1234 at checkout' },
+ channel: { pt: 'Online', es: 'En línea', en: 'Online' },
+ checkedDate: '30/11/2026',
+ url: 'https://www.perfume.com/coupons'
+}
+];
 
       var currentLang = 'pt';
 
