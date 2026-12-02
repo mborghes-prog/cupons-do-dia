@@ -529,7 +529,13 @@ gtag('config', 'G-E3JN17HCQ4');
     </li>
   </ol>
 
-  <form id="vip-optin" action="#" method="post">
+  <form id="vip-optin" action="https://formsubmit.co/1fd161d3382d3b2e7a966543ad655f78" method="post">
+    <input type="hidden" name="_subject" value="[Cupons VIP] Novo opt-in de membro">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" value="https://cupons.watigo.app/?vip=obrigado">
+    <input type="hidden" name="origem" value="form-obrigado-cupons-vip">
+    <input type="text" name="_honey" style="display:none">
     <h2>Confirmar meu WhatsApp</h2>
     <p class="fineprint">Use o mesmo e-mail da assinatura, pra gente casar o pagamento com o seu número.</p>
 
@@ -553,6 +559,7 @@ gtag('config', 'G-E3JN17HCQ4');
     </label>
 
     <button class="cta" type="submit">Ativar meus alertas</button>
+    <p id="vip-erro" style="display:none">Não conseguimos registrar agora. Tenta de novo em instantes — ou ativa pelo WhatsApp: <a href="https://wa.me/14077847055?text=Sou%20membro%20do%20Cupons%20VIP%20e%20quero%20ativar%20meus%20alertas">ativar pelo WhatsApp</a></p>
     <p class="fineprint">Ao enviar, registramos seu aceite com data e hora. Essa autorização vale só pros alertas do Cupons VIP.</p>
   </form>
 
@@ -570,12 +577,44 @@ gtag('config', 'G-E3JN17HCQ4');
 </div>
 </div>
 <script>
-// Formulário de opt-in do Cupons VIP: confirmação local apenas — a fiação com o endpoint de registro está pendente (não inventar destino).
-document.getElementById('vip-optin').addEventListener('submit', function (e) {
-  e.preventDefault();
-  document.getElementById('ok').style.display = 'block';
-  document.getElementById('ok').scrollIntoView({ behavior: 'smooth', block: 'center' });
-});
+// Formulário de opt-in do Cupons VIP: envio real pro endpoint FormSubmit (https://formsubmit.co/1fd161d3382d3b2e7a966543ad655f78) — o registro cai no e-mail marcelo@watigo.app; a reconciliação diária da Juno aplica a tag cupons-vip-ativo no Watigo.
+(function () {
+  var form = document.getElementById('vip-optin');
+  var btn = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    btn.disabled = true;
+    btn.textContent = 'Enviando...';
+    var dados = {
+      nome: form.elements.nome.value,
+      email: form.elements.email.value,
+      whatsapp: form.elements.whatsapp.value,
+      optin_whatsapp: form.elements.optin_whatsapp.checked ? 'sim' : '',
+      aceite_termos: form.elements.aceite_termos.checked ? 'sim' : '',
+      origem: 'form-obrigado-cupons-vip',
+      registrado_em: new Date().toISOString(),
+      _subject: '[Cupons VIP] Novo opt-in de membro',
+      _template: 'table',
+      _captcha: 'false'
+    };
+    fetch('https://formsubmit.co/ajax/1fd161d3382d3b2e7a966543ad655f78', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(dados)
+    }).then(function (resp) {
+      if (!resp.ok) throw new Error('resposta nao-ok');
+      document.getElementById('vip-erro').style.display = 'none';
+      document.getElementById('ok').style.display = 'block';
+      document.getElementById('ok').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      form.reset();
+    }).catch(function () {
+      document.getElementById('vip-erro').style.display = 'block';
+    }).then(function () {
+      btn.disabled = false;
+      btn.textContent = 'Ativar meus alertas';
+    });
+  });
+})();
 </script>
 <script>
 (() => {
@@ -589,9 +628,9 @@ document.getElementById('vip-optin').addEventListener('submit', function (e) {
  // Trava anti-cache: versão desta edição do conteúdo e horário desta publicação (America/New_York, 24h).
  const VERSAO_EDICAO = '2026-11-27';
  // Data da PRÓXIMA edição completa (agenda seg/qua/sex): a cada edição publicada, as rotinas avançam esta constante pra seg/qua/sex seguinte.
- const PROXIMA_EDICAO = '2026-12-02';
- const ATUALIZADO_HORA = '23:48';
- const ATUALIZADO_EM_ISO = '2026-12-01T23:48:00-05:00';
+ const PROXIMA_EDICAO = '2026-12-04';
+ const ATUALIZADO_HORA = '00:04';
+ const ATUALIZADO_EM_ISO = '2026-12-02T00:04:09-05:00';
  const BUSINESS_WA = '14077847055';
  // Alt localizado da arte oficial da campanha patrocinada (banner embutido na oferta patrocinada).
  const ADV_ART_ALT = {pt:'Divulgue sua oferta para brasileiros na Central Florida',es:'Promociona tu oferta entre los brasileños de Florida Central',en:'Promote your offer to Brazilians in Central Florida'};
