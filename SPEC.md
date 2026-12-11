@@ -36,7 +36,7 @@ Lista as ofertas ativas de uma loja.
 
 ### 2.3 `ofertas_por_categoria`
 Lista as ofertas ativas de uma categoria.
-- **Inputs:** `categoria` (string, obrigatório). Categorias válidas: `supermercado`, `farmacia`, `moda`, `casa`, `tech`, `beleza`, `cinema`, `brinquedos`, `clubes`.
+- **Inputs:** `categoria` (string, obrigatório). Categorias válidas: `supermercado`, `farmacia`, `moda`, `casa`, `tech`, `beleza`, `cinema`, `brinquedos`, `clubes`, `academias`, `achados_penny`, `marketplaces`, `pets`, `restaurantes`, `servicos` (as seis últimas entraram com o feed vivo das edições — slugs conferidos em `offers.json` em 11/dez/2026).
 - **Output:** categoria + lista de ofertas + divulgação.
 - **Exemplos:** PT: "Ofertas de beleza" / "Tem alguma coisa de cinema?" · EN: "Beauty deals"
 

@@ -1,6 +1,11 @@
 # Conector Juno Cupons (MCP) — somente biblioteca padrao do Python 3.12.
 FROM python:3.12-slim
 
+# curl: necessario pro health check HTTP do Coolify (a imagem slim nao traz curl/wget).
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends curl \
+    && rm -rf /var/lib/apt/lists/*
+
 WORKDIR /app
 COPY server.py offers.json ./
 

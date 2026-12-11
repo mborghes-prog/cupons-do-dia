@@ -214,24 +214,32 @@ def tool_edicao_atual(args, data, client):
 
 TOOLS = [
     {"name": "buscar_ofertas",
+     "title": "Buscar ofertas verificadas",
      "description": "Busca ofertas e cupons verificados dos EUA (em portugues) por texto livre, com filtros opcionais de loja e categoria. Retorna preco conferido, validade, link da oferta e divulgacao de afiliado.",
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True},
      "inputSchema": {"type": "object", "properties": {
          "query": {"type": "string", "description": "Termo livre: produto, marca ou necessidade"},
          "loja": {"type": "string"}, "categoria": {"type": "string"},
          "lang": {"type": "string", "enum": ["pt", "en"], "default": "pt"},
          "limit": {"type": "integer", "default": 10}}, "required": ["query"]}},
     {"name": "ofertas_por_loja",
+     "title": "Ofertas por loja",
      "description": "Lista as ofertas verificadas ativas de uma loja (Walmart, Amazon, Costco, Sam's Club, Target, Publix etc.).",
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True},
      "inputSchema": {"type": "object", "properties": {
          "loja": {"type": "string"}, "lang": {"type": "string", "enum": ["pt", "en"], "default": "pt"},
          "limit": {"type": "integer", "default": 10}}, "required": ["loja"]}},
     {"name": "ofertas_por_categoria",
-     "description": "Lista as ofertas verificadas ativas de uma categoria: supermercado, farmacia, moda, casa, tech, beleza, cinema, brinquedos, clubes.",
+     "title": "Ofertas por categoria",
+     "description": "Lista as ofertas verificadas ativas de uma categoria: academias, achados_penny, beleza, casa, cinema, clubes, farmacia, marketplaces, moda, pets, restaurantes, servicos, supermercado, tech.",
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True},
      "inputSchema": {"type": "object", "properties": {
          "categoria": {"type": "string"}, "lang": {"type": "string", "enum": ["pt", "en"], "default": "pt"},
          "limit": {"type": "integer", "default": 10}}, "required": ["categoria"]}},
     {"name": "edicao_atual",
+     "title": "Edição atual do Cupons do Dia",
      "description": "Resumo da edicao mais recente do Cupons do Dia: destaques verificados do dia e link da pagina completa.",
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "openWorldHint": True},
      "inputSchema": {"type": "object", "properties": {
          "lang": {"type": "string", "enum": ["pt", "en"], "default": "pt"},
          "limit": {"type": "integer", "default": 5}}}},

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conector Juno Cupons (MCP) — Ofertas verificadas para o seu assistente de IA</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #101c30; color: #f4f1e8; margin: 0; padding: 32px 18px; line-height: 1.6; }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { color: #f5b921; font-size: 26px; }
+  h2 { color: #f5b921; font-size: 18px; margin-top: 26px; }
+  p, li { font-size: 15px; color: #dde3ee; }
+  .atualizado { color: #93a1ba; font-size: 13px; }
+  a { color: #f5b921; }
+  code { background: #1b2c49; color: #f5b921; padding: 1px 6px; border-radius: 4px; font-size: 14px; }
+  pre { background: #1b2c49; padding: 12px 14px; border-radius: 8px; overflow-x: auto; }
+  pre code { background: none; padding: 0; color: #dde3ee; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Conector Juno Cupons (MCP)</h1>
+  <p class="atualizado">Documentação do conector · Última atualização: 11 de dezembro de 2026 · Juno Cupons é um produto do Cupons do Dia (cupons.watigo.app), operado por 2 Wings Business LLC.</p>
+
+  <h2>O que é</h2>
+  <p>O Conector Juno Cupons leva as <strong>ofertas e cupons verificados dos EUA</strong> do Cupons do Dia para dentro do seu assistente de IA. Cada oferta é conferida na página oficial da loja antes de publicar — preço, validade e código — e a resposta sempre informa quando foi conferida. É o primeiro conector de cupons verificados <strong>em português</strong>, pensado para brasileiros que moram nos EUA.</p>
+  <p>O conector é <strong>somente-leitura</strong>: ele consulta ofertas. Ele não faz compras, não pede login e não coleta dados pessoais.</p>
+
+  <h2>Endpoint</h2>
+  <pre><code>https://mcp.cupons.watigo.app/mcp</code></pre>
+  <p>Transporte: MCP Streamable HTTP (JSON-RPC 2.0). Sem autenticação.</p>
+
+  <h2>Como adicionar</h2>
+  <p><strong>Claude (conector personalizado):</strong> em Configurações → Conectores → "Adicionar conector personalizado", informe o nome <em>Juno Cupons</em> e a URL do endpoint acima. Depois é só perguntar pelas ofertas na conversa.</p>
+  <p><strong>ChatGPT:</strong> em Configurações → Apps e conectores (modo desenvolvedor), crie um conector com a URL do endpoint acima e atualize a lista de ferramentas.</p>
+  <p><strong>Cursor:</strong> no arquivo <code>mcp.json</code>, adicione:</p>
+  <pre><code>{
+  "mcpServers": {
+    "juno-cupons": {
+      "url": "https://mcp.cupons.watigo.app/mcp"
+    }
+  }
+}</code></pre>
+
+  <h2>As 4 ferramentas</h2>
+  <ul>
+    <li><strong>Buscar ofertas verificadas</strong> (<code>buscar_ofertas</code>) — busca ofertas verificadas por termo, produto ou marca. Use quando quiser uma oferta ou cupom sem fixar uma loja. Ex.: <em>"Tem alguma oferta boa no Costco hoje?"</em> / <em>"Quero um cupom de air fryer"</em>.</li>
+    <li><strong>Ofertas por loja</strong> (<code>ofertas_por_loja</code>) — lista as ofertas verificadas ativas de uma loja (Amazon, Walmart, Costco, Sam's Club, BJ's, Target, Publix e outras monitoradas). Ex.: <em>"O que tem no Sam's Club?"</em></li>
+    <li><strong>Ofertas por categoria</strong> (<code>ofertas_por_categoria</code>) — lista ofertas verificadas por categoria: supermercado, farmácia, casa, tech, beleza, brinquedos, cinema, clubes, pets, restaurantes e outras. Ex.: <em>"Quais as melhores ofertas de supermercado dessa semana?"</em></li>
+    <li><strong>Edição atual do Cupons do Dia</strong> (<code>edicao_atual</code>) — retorna as ofertas da edição mais recente, com os destaques da seleção editorial. Ex.: <em>"Me mostra a edição atual do Cupons do Dia"</em>.</li>
+  </ul>
+  <p>Todas as ferramentas são somente-leitura (<code>readOnlyHint: true</code>) e retornam links externos para as lojas e para a página da oferta em cupons.watigo.app. Respostas em português por padrão, e em inglês quando a pergunta vier em inglês (<code>lang</code>).</p>
+
+  <h2>Privacidade — resumo</h2>
+  <p>O conector Juno Cupons é somente-leitura e público: não pede login, não coleta nome, e-mail ou dados pessoais, e não faz compras. As consultas (loja, categoria ou termo buscado) são registradas de forma agregada e anônima apenas para estatísticas de uso e melhoria da seleção de ofertas. As respostas contêm links para as lojas e para cupons.watigo.app; ao clicar, valem as políticas de privacidade de cada destino.</p>
+  <p>Detalhes: <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a>.</p>
+
+  <h2>Divulgação de afiliados</h2>
+  <p>Alguns links são de afiliados: você não paga nada a mais e o Cupons do Dia pode receber uma comissão. Essa divulgação acompanha também cada resposta do conector.</p>
+
+  <hr>
+  <h2>English</h2>
+  <p><strong>What it is:</strong> the Juno Coupons connector brings Cupons do Dia's <strong>verified US deals and coupons</strong> into your AI assistant. Every offer is checked at the retailer's official page before publishing — price, expiry and code — and every answer shows when it was checked. It is read-only: it never makes purchases, requires no sign-in and collects no personal data.</p>
+  <p><strong>Endpoint:</strong> <code>https://mcp.cupons.watigo.app/mcp</code> (MCP Streamable HTTP, no authentication).</p>
+  <p><strong>Add it:</strong> in Claude, Settings → Connectors → "Add custom connector" with the endpoint URL; in ChatGPT, Settings → Apps &amp; connectors (developer mode); in Cursor, add the URL to <code>mcp.json</code> as shown above.</p>
+  <p><strong>Tools:</strong> <code>buscar_ofertas</code> (search verified deals), <code>ofertas_por_loja</code> (deals by store), <code>ofertas_por_categoria</code> (deals by category), <code>edicao_atual</code> (latest Cupons do Dia edition). Example prompts: <em>"Any good Costco deals today?"</em>, <em>"What are the best grocery deals this week?"</em>, <em>"Show me the latest Cupons do Dia edition"</em>.</p>
+  <p><strong>Privacy summary:</strong> the Juno Coupons connector is read-only and public: it requires no sign-in, collects no name, email or personal data, and never makes purchases. Queries (store, category or search term) are logged in aggregate, anonymous form for usage statistics and offer curation only. Answers contain links to retailers and to cupons.watigo.app; once clicked, each destination's own privacy policy applies.</p>
+  <p>Support: <a href="mailto:partner@cupons.watigo.app">partner@cupons.watigo.app</a></p>
+</main>
+</body>
+</html>
