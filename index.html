@@ -172,6 +172,57 @@ gtag('config', 'G-E3JN17HCQ4');
 #juno-studio .filters.cat-filters button[aria-pressed="true"] .seg-sub{color:#c9d3ea}
 #juno-studio .filters.cat-filters button[aria-pressed="true"] .cat-count{background:#ffd23f;color:#1b2a52}
 #juno-studio .filters.cat-filters button.seg-feat-all[aria-pressed="true"]{box-shadow:0 0 0 2px #ffd23f,0 2px 6px rgba(19,28,50,.16)}
+
+/* ===== Sidebar de categorias (preview local) ===== */
+#juno-studio .sb-main{min-width:0}
+#juno-studio .sb-fab{display:none}
+#juno-studio .sb-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+#juno-studio .sb-title{font-size:16.5px;font-weight:850;color:var(--text)}
+#juno-studio .sb-close{flex:none;width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font-size:15px;cursor:pointer}
+#juno-studio .sb-aside .seg-group-title{margin:16px 2px 8px}
+@media (max-width:1023.5px){
+#juno-studio .sb-fab{display:inline-flex;align-items:center;gap:7px;position:sticky;top:10px;z-index:60;margin:0 0 12px;padding:10px 18px;border-radius:999px;border:1.5px solid #1b2a52;background:#1b2a52;color:#ffdb53;font:inherit;font-weight:800;font-size:14.5px;box-shadow:0 4px 14px rgba(19,28,50,.28);cursor:pointer}
+#juno-studio .sb-aside{position:fixed;top:0;left:0;bottom:0;width:min(320px,88vw);background:var(--paper);z-index:120;transform:translateX(-107%);transition:transform .3s ease;overflow-y:auto;padding:16px 14px 26px;box-shadow:0 0 44px rgba(19,28,50,.35)}
+#juno-studio .sb-aside.open{transform:none}
+#juno-studio .sb-overlay{position:fixed;inset:0;background:rgba(19,28,50,.48);z-index:110}
+#juno-studio .sb-overlay[hidden]{display:none}
+}
+@media (min-width:1024px){
+#juno-studio .sb-layout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:start}
+#juno-studio .sb-aside{position:sticky;top:14px;max-height:calc(100vh - 28px);overflow-y:auto;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:16px 14px 18px}
+#juno-studio .sb-close{display:none}
+#juno-studio .sb-overlay{display:none}
+}
+
+/* Modelo C — tiles com destaques */
+#juno-studio .sb-model-c .sb-promo{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:12px 13px;border-radius:14px;border:0;font:inherit;cursor:pointer;margin:0 0 9px;min-height:60px}
+#juno-studio .sb-model-c .sb-promo-ic{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.35);font-size:21px}
+#juno-studio .sb-model-c .sb-promo-penny{background:linear-gradient(135deg,#ffd23f,#f0ad1e);color:#1b2a52}
+#juno-studio .sb-model-c .sb-promo-penny .seg-sub{color:#6b4e08}
+#juno-studio .sb-model-c .sb-promo-penny .cat-count{margin-left:auto;flex:none;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:800;background:rgba(27,42,82,.14);color:#1b2a52}
+#juno-studio .sb-model-c .sb-promo-today{background:linear-gradient(135deg,#e5484d,#c62f35);color:#fff}
+#juno-studio .sb-model-c .sb-promo-today .seg-sub{color:#ffd9da}
+#juno-studio .sb-model-c .sb-promo-today .qf-count{margin-left:auto;flex:none;font-weight:800;font-size:13px}
+#juno-studio .sb-model-c .sb-promo-today[aria-pressed="true"]{box-shadow:0 0 0 3px #1b2a52}
+#juno-studio .sb-model-c .sb-promo-penny[aria-pressed="true"]{box-shadow:0 0 0 3px #1b2a52}
+#juno-studio .sb-model-c .sb-tiles{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#juno-studio .sb-model-c .sb-tile{display:flex;flex-direction:column;align-items:flex-start;gap:8px;width:100%;text-align:left;padding:11px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--text);font:inherit;font-weight:650;cursor:pointer}
+#juno-studio .sb-model-c .sb-tile-ic{border-radius:50%;width:40px;height:40px}
+#juno-studio .sb-model-c .sb-tile-row{display:flex;align-items:center;gap:6px;width:100%}
+#juno-studio .sb-model-c .sb-tile .cat-count{margin-left:auto;flex:none;border-radius:999px;padding:2px 8px;font-size:12px;font-weight:800;background:var(--soft);color:var(--text)}
+#juno-studio .sb-model-c .sb-tile[aria-pressed="true"]{background:#1b2a52;color:#fff;border-color:#1b2a52}
+#juno-studio .sb-model-c .sb-tile[aria-pressed="true"] .cat-count{background:#ffd23f;color:#1b2a52}
+#juno-studio .sb-model-c .sb-tile-wide{flex-direction:row;align-items:center}
+#juno-studio .sb-model-c .sb-tile-all{background:#1b2a52;color:#fff;border-color:#1b2a52}
+#juno-studio .sb-model-c .sb-tile-all .seg-ic{background:rgba(255,255,255,.16)}
+#juno-studio .sb-model-c .sb-tile-all .seg-sub{color:#c9d3ea}
+#juno-studio .sb-model-c .sb-tile-all .cat-count{background:#ffd23f;color:#1b2a52;opacity:1}
+#juno-studio .sb-model-c .sb-tile-all[aria-pressed="true"]{box-shadow:0 0 0 2px #ffd23f,0 2px 6px rgba(19,28,50,.16)}
+#juno-studio .sb-model-c .sb-tile .seg-name{overflow-wrap:break-word;font-size:13.5px;flex:1;min-width:0}
+
+@media (min-width:1024px){#juno-studio .sb-model-c{width:280px}}
+@media (max-width:1023.5px){#juno-studio .sb-model-c{width:min(330px,90vw)}}
+
 #juno-studio .miniticket.mt-prod{background:#ffffff;border-color:#b08d2a;color:#1b2a52}
 #juno-studio .miniticket.mt-prod .mt-detail{color:#5a6478}
 #juno-studio .mt-photo{position:relative;flex:none;display:block;width:76px;height:76px}
@@ -433,6 +484,14 @@ gtag('config', 'G-E3JN17HCQ4');
         </div>
         <a id="juno-ext" class="redes-btn" href="https://chromewebstore.google.com/detail/knaaligfailalljegphoolkhjiobghan" target="_blank" rel="noopener noreferrer">Instalar a extensão</a>
       </div>
+            <button class="sb-fab" id="juno-sb-fab" type="button" aria-expanded="false" aria-controls="juno-sidebar">☰ <span id="juno-sb-fab-label">Categorias</span></button>
+      <div class="sb-layout">
+      <div class="sb-overlay" id="juno-sb-overlay" hidden></div>
+      <aside class="sb-aside sb-model-c" id="juno-sidebar" aria-label="Categorias">
+        <div class="sb-head"><span class="sb-title" id="juno-sb-title">🏷️ Categorias</span><button class="sb-close" id="juno-sb-close" type="button" aria-label="Fechar categorias">✕</button></div>
+        <div class="sb-body" id="juno-sb-body"></div>
+      </aside>
+      <div class="sb-main">
       <label><span class="edition" id="juno-search-label">Buscar ofertas</span><input id="juno-search" type="search" autocomplete="off" placeholder="Loja, oferta, código ou SKU"></label>
       <p class="tf-label qf-label" id="juno-qflabel">Busca rápida</p>
       <nav class="filters quick-filters" aria-label="Busca rápida" id="juno-quickfilters"></nav>
@@ -459,6 +518,7 @@ gtag('config', 'G-E3JN17HCQ4');
       <div class="cards" id="juno-cards"></div>
       <p class="status" id="juno-status" role="status"></p>
       <details class="brands-panel"><summary id="juno-brands-summary">Marcas e lojas da edição</summary><div class="brand-directory" id="juno-brands"></div><p class="notice"><a class="secondary" id="juno-adv-link-dir" href="https://cupons.watigo.app/anuncie.html">Anuncie sua oferta</a></p></details>
+      </div></div>
       </div>
       <div id="juno-offer-view" class="offer-view" hidden></div>
       <div id="juno-coupon-view" class="coupon-view" hidden></div>
@@ -1346,6 +1406,7 @@ gtag('config', 'G-E3JN17HCQ4');
   get('count').textContent = rows.length + ' ' + (rows.length === 1 ? t.countOne : t.countMany) + ' · ' + brandCount + ' ' + (brandCount === 1 ? t.brandOne : t.brandMany);
   if (view === 'segment') { renderSegmentHead(); get('segview-count').textContent = rows.length + ' ' + (rows.length === 1 ? t.countOne : t.countMany); }
   for(const button of get('filters').querySelectorAll('button[data-cat]')) button.setAttribute('aria-pressed',String(button.dataset.cat===selected));
+   if (typeof syncSidebar === 'function') syncSidebar();
   updateCatCounts();
   updateQuickCounts();
  }
@@ -1416,8 +1477,203 @@ gtag('config', 'G-E3JN17HCQ4');
    parts.push(grid);
   }
   wrap.replaceChildren(...parts);
+  if (typeof buildSidebar === 'function') buildSidebar();
   updateCatCounts();
  }
+
+  // ===== Sidebar de categorias: mesma árvore/dados dos cards e o MESMO filtro (openSegment/exitSegment) =====
+  function sbOpenDrawer() {
+   const a = get('sidebar'); if (a) a.classList.add('open');
+   const o = get('sb-overlay'); if (o) o.hidden = false;
+   const f = get('sb-fab'); if (f) f.setAttribute('aria-expanded','true');
+  }
+  function sbCloseDrawer() {
+   const a = get('sidebar'); if (a) a.classList.remove('open');
+   const o = get('sb-overlay'); if (o) o.hidden = true;
+   const f = get('sb-fab'); if (f) f.setAttribute('aria-expanded','false');
+  }
+  function sbWire() {
+   if (window.__sbWired) return; window.__sbWired = true;
+   const f = get('sb-fab'); if (f) f.onclick = sbOpenDrawer;
+   const c = get('sb-close'); if (c) c.onclick = sbCloseDrawer;
+   const o = get('sb-overlay'); if (o) o.onclick = sbCloseDrawer;
+   document.addEventListener('keydown', e => { if (e.key === 'Escape') sbCloseDrawer(); });
+   if (location.hash.indexOf('categorias') >= 0) { const a = get('sidebar'); if (a) a.style.transition = 'none'; sbOpenDrawer(); }
+  }
+  function sbGoTo(name) {
+   if (name === 'Todas') exitSegment(); else openSegment(name, true);
+   sbCloseDrawer();
+  }
+  function sbCountPill(name) {
+   const cnt = node('span','','cat-count');
+   cnt.dataset.countFor = name;
+   return cnt;
+  }
+  function sbQuickChip(key, icon, label) {
+   const b = node('button');
+   b.type = 'button';
+   b.dataset.qf = key;
+   const active = key === 'today' ? quickToday : key === 'code' ? quickCode : quickSort;
+   b.setAttribute('aria-pressed', String(active));
+   const ic = node('span', icon, 'cat-icon');
+   ic.setAttribute('aria-hidden','true');
+   b.append(ic, node('span', label));
+   if (key !== 'sort') {
+    const cnt = node('span','','qf-count');
+    cnt.dataset.qfCount = key;
+    b.append(cnt);
+   }
+   b.onclick = () => {
+    if (key === 'today') quickToday = !quickToday;
+    else if (key === 'code') quickCode = !quickCode;
+    else quickSort = !quickSort;
+    buildQuickFilters();
+    render();
+   };
+   return b;
+  }
+  function sbQuickRow() {
+   const t = UI[lang];
+   const nav = node('nav','','filters quick-filters sb-quick');
+   nav.setAttribute('aria-label', t.quickLabel);
+   const defs = [['today','⏰',t.qfToday],['code','🎟️',t.qfCode],['sort','🔥',t.qfSort]];
+   nav.replaceChildren(...defs.map(([k,i,l]) => sbQuickChip(k,i,l)));
+   return nav;
+  }
+  function sbData() {
+   const present = new Set(offers.filter(offer => !offer.rascunho).map(offer => offer.category));
+   const grouped = new Set(['Achados Penny']);
+   const groups = [];
+   for (const group of SEG_GROUPS) {
+    const cats = group.cats.filter(name => present.has(name) && catCount(name) > 0);
+    cats.sort((a,b) => catCount(b) - catCount(a));
+    if (!cats.length) continue;
+    for (const name of cats) grouped.add(name);
+    groups.push({label: group.label, bg: group.bg, cats});
+   }
+   const rest = [...present].filter(name => !grouped.has(name) && catCount(name) > 0);
+   rest.sort((a,b) => catCount(b) - catCount(a));
+   return {groups, rest};
+  }
+  function sbHead() {
+   const label = lang === 'es' ? 'Categorías' : lang === 'en' ? 'Categories' : 'Categorias';
+   const title = get('sb-title'); if (title) title.textContent = '🏷️ ' + label;
+   const fab = get('sb-fab-label'); if (fab) fab.textContent = label;
+   const aside = get('sidebar'); if (aside) aside.setAttribute('aria-label', label);
+  }
+  function syncSidebar() {
+   const body = get('sb-body');
+   if (!body) return;
+   for (const b of body.querySelectorAll('button[data-cat]')) b.setAttribute('aria-pressed', String(b.dataset.cat === selected));
+   for (const b of body.querySelectorAll('button[data-qf]')) {
+    const k = b.dataset.qf;
+    b.setAttribute('aria-pressed', String(k === 'today' ? quickToday : k === 'code' ? quickCode : quickSort));
+   }
+   const inp = body.querySelector('.sb-search');
+   const main = get('search');
+   if (inp && main && document.activeElement !== inp && inp.value !== main.value) inp.value = main.value;
+  }
+
+  function sbPromoPenny() {
+   const b = node('button','','sb-promo sb-promo-penny');
+   b.type = 'button';
+   b.dataset.cat = 'Achados Penny';
+   b.setAttribute('aria-pressed', String(selected === 'Achados Penny'));
+   const ic = node('span', catIcon('Achados Penny') || '🔎', 'sb-promo-ic');
+   ic.setAttribute('aria-hidden','true');
+   b.append(ic);
+   const txt = node('span','','seg-txt');
+   txt.append(node('span', catName('Achados Penny'), 'seg-name'));
+   txt.append(node('span', UI[lang].pennySub, 'seg-sub'));
+   b.append(txt);
+   b.append(sbCountPill('Achados Penny'));
+   b.onclick = () => sbGoTo('Achados Penny');
+   return b;
+  }
+  function sbPromoToday() {
+   const t = UI[lang];
+   const b = node('button','','sb-promo sb-promo-today');
+   b.type = 'button';
+   b.dataset.qf = 'today';
+   b.setAttribute('aria-pressed', String(quickToday));
+   const ic = node('span','⏰','sb-promo-ic');
+   ic.setAttribute('aria-hidden','true');
+   b.append(ic);
+   const txt = node('span','','seg-txt');
+   txt.append(node('span', t.qfToday, 'seg-name'));
+   txt.append(node('span', t.quickLabel, 'seg-sub'));
+   b.append(txt);
+   const cnt = node('span','','qf-count');
+   cnt.dataset.qfCount = 'today';
+   b.append(cnt);
+   b.onclick = () => { quickToday = !quickToday; buildQuickFilters(); render(); };
+   return b;
+  }
+  function sbTileC(name, bg) {
+   const b = node('button','','sb-tile');
+   b.type = 'button';
+   b.dataset.cat = name;
+   b.setAttribute('aria-pressed', String(name === selected));
+   const icon = catIcon(name);
+   if (icon) {
+    const ic = node('span', icon, 'seg-ic sb-tile-ic');
+    ic.setAttribute('aria-hidden','true');
+    if (bg) ic.style.setProperty('--seg-bg', bg);
+    b.append(ic);
+   }
+   const row = node('span','','sb-tile-row');
+   row.append(node('span', catName(name), 'seg-name'));
+   row.append(sbCountPill(name));
+   b.append(row);
+   b.onclick = () => sbGoTo(name);
+   return b;
+  }
+  function sbTileTodas() {
+   const b = node('button','','sb-tile sb-tile-wide sb-tile-all');
+   b.type = 'button';
+   b.dataset.cat = 'Todas';
+   b.setAttribute('aria-pressed', String(selected === 'Todas'));
+   const icon = catIcon('Todas');
+   if (icon) {
+    const ic = node('span', icon, 'seg-ic');
+    ic.setAttribute('aria-hidden','true');
+    b.append(ic);
+   }
+   const txt = node('span','','seg-txt');
+   txt.append(node('span', UI[lang].all, 'seg-name'));
+   txt.append(node('span', UI[lang].allSub, 'seg-sub'));
+   b.append(txt);
+   b.append(sbCountPill('Todas'));
+   b.onclick = () => sbGoTo('Todas');
+   return b;
+  }
+  function buildSidebar() {
+   const body = get('sb-body');
+   if (!body) return;
+   sbHead();
+   const t = UI[lang];
+   const parts = [];
+   if (catCount('Achados Penny') > 0) parts.push(sbPromoPenny());
+   parts.push(sbPromoToday());
+   parts.push(sbTileTodas());
+   const data = sbData();
+   for (const g of data.groups) {
+    parts.push(node('p', t[g.label], 'seg-group-title'));
+    const grid = node('div','','sb-tiles');
+    for (const name of g.cats) grid.append(sbTileC(name, g.bg));
+    parts.push(grid);
+   }
+   if (data.rest.length) {
+    const grid = node('div','','sb-tiles');
+    for (const name of data.rest) grid.append(sbTileC(name, null));
+    parts.push(grid);
+   }
+   body.replaceChildren(...parts);
+   updateQuickCounts();
+   syncSidebar();
+   sbWire();
+  }
+
  function setAnchorLabel(anchor, text) {
   const textNode = [...anchor.childNodes].find(child => child.nodeType === 3);
   if (textNode) textNode.textContent = text;
