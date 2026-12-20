@@ -2,11 +2,11 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-18T15:22:27.684379+00:00",
+  "gerado_em": "2026-12-20T15:56:24.884500+00:00",
   "edicao": {
    "data": "2026-12-18",
    "titulo": "Edição de sexta-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-18T10:06:50-05:00"
+   "atualizado_em": "2026-12-20T07:08:56-05:00"
   },
   "total_bruto_pagina": 92,
   "excluidas_demo_rascunho": 1,
@@ -74,7 +74,7 @@
    "categoria": "marketplaces",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "petsmart-xmas15",
@@ -93,7 +93,7 @@
    "categoria": "pets",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "sephora-allscents",
@@ -231,13 +231,13 @@
   {
    "id": "cvs-photo-codes",
    "loja": "CVS Photo",
-   "titulo": "Códigos de foto da CVS vencem AMANHÃ, 19/12: 50PHOTO, 12PRINTS, PEACE, JOLLY e ORNAMENT3",
+   "titulo": "Códigos de foto da CVS até 26/12: SLEIGH com 60% OFF em cartões e JINGLE60 com 60% OFF em wall décor",
    "preco": null,
    "preco_referencia": null,
    "moeda": "USD",
    "mecanica": "cupom_codigo",
-   "codigo_cupom": "50PHOTO",
-   "validade": "2026-12-19T23:59:59-05:00",
+   "codigo_cupom": "SLEIGH",
+   "validade": "2026-12-26T23:59:59-05:00",
    "link": "https://www.cvs.com/photo",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=cvs-photo-codes",
    "imagem": null,
@@ -245,7 +245,7 @@
    "categoria": "farmacia",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "ulta-cheer",
@@ -302,7 +302,7 @@
    "categoria": "clubes",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "ikea-moveis-1207",
@@ -321,13 +321,13 @@
    "categoria": "casa",
    "cidade": "Orlando, FL",
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "wayfair-moveis-1207",
    "loja": "Wayfair",
-   "titulo": "Sofás em sale: Fleetwood de US$ 1.799 por US$ 1.599",
-   "preco": 1599.0,
+   "titulo": "Sofás em sale: Fleetwood de US$ 1.799 por US$ 1.549",
+   "preco": 1549.0,
    "preco_referencia": 1799.0,
    "moeda": "USD",
    "mecanica": "preco_direto",
@@ -340,7 +340,7 @@
    "categoria": "casa",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "victoriassecret-offercodes",
@@ -364,7 +364,7 @@
   {
    "id": "macys-great-gift",
    "loja": "Macy's",
-   "titulo": "NOVO: The Great Gift Sale com 30–60% OFF em estilos selecionados — até 20/12",
+   "titulo": "NOVO: The Great Gift Sale com 30–70% OFF em estilos selecionados — até 20/12",
    "preco": null,
    "preco_referencia": null,
    "moeda": "USD",
@@ -378,7 +378,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "target-holiday-deals",
@@ -454,7 +454,7 @@
    "categoria": "supermercado",
    "cidade": "Orlando, FL",
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "winndixie-encarte-1216",
@@ -853,7 +853,7 @@
    "categoria": "achados_penny",
    "cidade": "Clermont, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-husky-worklight",
@@ -872,7 +872,7 @@
    "categoria": "achados_penny",
    "cidade": "Tampa, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-milwaukee-handtruck",
@@ -891,7 +891,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-packout-cabinet",
@@ -910,7 +910,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-hazel-vanity",
@@ -929,7 +929,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-kohler-forte",
@@ -948,7 +948,7 @@
    "categoria": "achados_penny",
    "cidade": "Orange Park, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-hampton-chelwood",
@@ -967,7 +967,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-hd-milwaukee-stripper",
@@ -986,7 +986,7 @@
    "categoria": "achados_penny",
    "cidade": "West Palm Beach, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   },
   {
    "id": "penny-dg-lista-0112",
@@ -1024,7 +1024,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-18"
+   "verificado_em": "2026-12-20"
   }
  ]
 }
