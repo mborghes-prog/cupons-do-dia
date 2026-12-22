@@ -2,11 +2,11 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-21T15:15:29.534737+00:00",
+  "gerado_em": "2026-12-22T14:19:40.183794+00:00",
   "edicao": {
    "data": "2026-12-21",
    "titulo": "Edição de segunda-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-21T10:06:08-05:00"
+   "atualizado_em": "2026-12-22T07:02:59-05:00"
   },
   "total_bruto_pagina": 95,
   "excluidas_demo_rascunho": 1,
@@ -74,7 +74,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "bestbuy-lastminute",
@@ -93,7 +93,7 @@
    "categoria": "tech",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "publix-encarte-1224",
@@ -112,7 +112,7 @@
    "categoria": "supermercado",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "oldnavy-extra20",
@@ -131,7 +131,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "jcpenney-jingle",
@@ -155,13 +155,13 @@
   {
    "id": "ikea-moveis-1207",
    "loja": "IKEA",
-   "titulo": "IKEA Family: sofá-cama FRIHETEN por US$ 699 (de US$ 899) — até 21/12",
-   "preco": 699.0,
-   "preco_referencia": 899.0,
+   "titulo": "Winter Sale IKEA: até 40% OFF em sofás e armários selecionados até 19/01/27 — BILLY por US$ 65 até 10/01",
+   "preco": 65.0,
+   "preco_referencia": null,
    "moeda": "USD",
    "mecanica": "preco_direto",
    "codigo_cupom": null,
-   "validade": "2026-12-21T23:59:59-05:00",
+   "validade": "2027-01-19T23:59:59-05:00",
    "link": "https://www.ikea.com/us/en/offers/",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=ikea-moveis-1207",
    "imagem": null,
@@ -169,7 +169,7 @@
    "categoria": "casa",
    "cidade": "Orlando, FL",
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "nike-finish",
@@ -207,7 +207,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "dsw-vip-sale",
@@ -340,7 +340,7 @@
    "categoria": "casa",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "ulta-cheer",
@@ -359,7 +359,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "kroger-mega-1229",
@@ -416,7 +416,7 @@
    "categoria": "supermercado",
    "cidade": "Orlando, FL",
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "walmart-rollbacks",
@@ -758,7 +758,7 @@
    "categoria": "casa",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "target-cetaphil-circle",
@@ -834,7 +834,7 @@
    "categoria": "achados_penny",
    "cidade": "Tampa, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-hd-hampton-chelwood",
@@ -853,7 +853,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-hd-johndeere-z320r",
@@ -872,7 +872,7 @@
    "categoria": "achados_penny",
    "cidade": "Clermont, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-hd-dewalt-hedge",
@@ -891,7 +891,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-hd-milwaukee-stripper",
@@ -910,7 +910,7 @@
    "categoria": "achados_penny",
    "cidade": "West Palm Beach, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-hd-hazel-vanity",
@@ -929,7 +929,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   },
   {
    "id": "penny-dg-lista-0112",
@@ -948,7 +948,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-21"
+   "verificado_em": "2026-12-22"
   }
  ]
 }
