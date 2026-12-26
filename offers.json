@@ -2,38 +2,38 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-26T04:11:58.045324+00:00",
+  "gerado_em": "2026-12-26T16:45:58.716552+00:00",
   "edicao": {
    "data": "2026-12-25",
    "titulo": "Edição de sexta-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-25T23:10:11-05:00"
+   "atualizado_em": "2026-12-26T07:06:18-05:00"
   },
   "total_bruto_pagina": 104,
   "excluidas_demo_rascunho": 1,
-  "excluidas_vencidas": 52,
-  "excluidas_nao_iniciadas": 2,
+  "excluidas_vencidas": 58,
+  "excluidas_nao_iniciadas": 0,
   "avisos": [
    "Categorias da pagina sem equivalente na SPEC secao 2.3, mantidas em slug proprio (dado fiel a edicao; SPEC deve ser emendada): Achados Penny, Marketplaces, Pets, Restaurantes, Serviços",
    "Campo imagem: a pagina embute fotos como data URI base64 (nao sao URLs); imagem fica null nas ofertas sem foto em URL http(s).",
-   "33 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
+   "28 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
   ]
  },
  "offers": [
   {
-   "id": "victoriassecret-offercodes",
-   "loja": "Victoria's Secret",
-   "titulo": "ÚLTIMO DIA — SHOPNOW: US$ 15 OFF em US$ 75 · US$ 25 OFF em US$ 100 · US$ 50 OFF em US$ 150+ (só hoje, 25/12) + brinde MERRY100",
+   "id": "publix-encarte-0101",
+   "loja": "Publix",
+   "titulo": "Encarte NOVO de Ano-Novo (26/12–01/01): BOGO em saladas Fresh Express, guacamole, hummus e camarão Margaritaville",
    "preco": null,
    "preco_referencia": null,
    "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "SHOPNOW",
-   "validade": "2026-12-25T23:59:59-05:00",
-   "link": "https://www.victoriassecret.com/us/offercodes",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=victoriassecret-offercodes",
+   "mecanica": "bogo",
+   "codigo_cupom": null,
+   "validade": "2027-01-01T23:59:59-05:00",
+   "link": "https://www.publix.com/savings/weekly-ad/new",
+   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=publix-encarte-0101",
    "imagem": null,
    "logo_verificado": true,
-   "categoria": "moda",
+   "categoria": "supermercado",
    "cidade": null,
    "fonte": "página oficial da loja",
    "verificado_em": "2026-12-25"
@@ -55,7 +55,7 @@
    "categoria": "farmacia",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "ulta-frag20",
@@ -74,7 +74,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "aldi-encarte-1229",
@@ -96,21 +96,21 @@
    "verificado_em": "2026-12-25"
   },
   {
-   "id": "winndixie-encarte-1216",
+   "id": "winndixie-encarte-1229",
    "loja": "Winn-Dixie",
-   "titulo": "Encarte Winn-Dixie TERMINA HOJE, 25/12 (só Rewards): presunto Smithfield US$ 1,49/lb, rib roast US$ 9,99/lb e camarão US$ 6,99",
-   "preco": null,
+   "titulo": "Encarte NOVO Winn-Dixie (26–29/12): lagosta por US$ 3,99 e frango por US$ 1,99/lb com cupom no app + Rewards",
+   "preco": 3.99,
    "preco_referencia": null,
    "moeda": "USD",
-   "mecanica": "preco_direto",
+   "mecanica": "bogo",
    "codigo_cupom": null,
-   "validade": "2026-12-25T23:59:59-05:00",
-   "link": "https://www.winndixie.com/weeklyad",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=winndixie-encarte-1216",
+   "validade": "2026-12-29T23:59:59-05:00",
+   "link": "https://www.winndixie.com/rewards",
+   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=winndixie-encarte-1229",
    "imagem": null,
    "logo_verificado": true,
    "categoria": "supermercado",
-   "cidade": "Orlando, FL",
+   "cidade": null,
    "fonte": "página oficial da loja",
    "verificado_em": "2026-12-25"
   },
@@ -207,45 +207,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
-  },
-  {
-   "id": "jcpenney-jingle",
-   "loja": "JCPenney",
-   "titulo": "JINGLE: extra 30% OFF pagando com cartão JCPenney ou extra 20% OFF com qualquer pagamento (Deal Days)",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "JINGLE",
-   "validade": "2026-12-25T23:59:59-05:00",
-   "link": "https://www.jcpenney.com/m/jcpenney-coupons",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=jcpenney-jingle",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "moda",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
-  },
-  {
-   "id": "jcpenney-2shimmer",
-   "loja": "JCPenney",
-   "titulo": "Biggest Jewelry Sale: extra 35% OFF em joias com o cartão da loja — código 2TWINKLE até 25/12",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "2TWINKLE",
-   "validade": "2026-12-25T23:59:59-05:00",
-   "link": "https://www.jcpenney.com/m/jcpenney-coupons",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=jcpenney-2shimmer",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "moda",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "kohls-clearance-pos-natal",
@@ -264,7 +226,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "jcpenney-beauty",
@@ -281,25 +243,6 @@
    "imagem": null,
    "logo_verificado": true,
    "categoria": "beleza",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
-  },
-  {
-   "id": "dsw-vip-sale",
-   "loja": "DSW",
-   "titulo": "30% OFF em presentes de última hora SÓ na loja física + até 70% OFF em botas femininas e até 30% OFF em UGG",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "preco_direto",
-   "codigo_cupom": null,
-   "validade": "2026-12-25T23:59:59-05:00",
-   "link": "https://www.dsw.com/content/coupons-and-promo-codes",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=dsw-vip-sale",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
    "verificado_em": "2026-12-25"
@@ -354,25 +297,6 @@
    "validade": "2026-12-31T23:59:00-08:00",
    "link": "https://pages.ebay.com/coupon/2026/fsi/balance26/",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=ebay-balance26",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "marketplaces",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
-  },
-  {
-   "id": "ebay-decsavings",
-   "loja": "eBay",
-   "titulo": "DECSAVINGS: até US$ 45 OFF no eBay por faixa de compra — até 31/12",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "DECSAVINGS",
-   "validade": "2026-12-31T23:59:00-08:00",
-   "link": "https://www.ebay.com/deals",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=ebay-decsavings",
    "imagem": null,
    "logo_verificado": true,
    "categoria": "marketplaces",
@@ -473,7 +397,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-packout-cabinet",
@@ -492,7 +416,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-husky-worklight",
@@ -511,7 +435,7 @@
    "categoria": "achados_penny",
    "cidade": "Tampa, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-johndeere-z320r",
@@ -530,7 +454,7 @@
    "categoria": "achados_penny",
    "cidade": "Clermont, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-hazel-vanity",
@@ -549,7 +473,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-kohler-forte",
@@ -568,7 +492,7 @@
    "categoria": "achados_penny",
    "cidade": "Orange Park, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-hampton-chelwood",
@@ -587,7 +511,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-milwaukee-stripper",
@@ -606,7 +530,7 @@
    "categoria": "achados_penny",
    "cidade": "West Palm Beach, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-dewalt-hedge",
@@ -625,7 +549,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-hd-dewalt-rightangle",
@@ -644,7 +568,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-25"
+   "verificado_em": "2026-12-26"
   },
   {
    "id": "penny-dg-lista-0112",
