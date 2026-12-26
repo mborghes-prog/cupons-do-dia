@@ -2,13 +2,13 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-26T03:53:17.242110+00:00",
+  "gerado_em": "2026-12-26T04:11:58.045324+00:00",
   "edicao": {
    "data": "2026-12-25",
    "titulo": "Edição de sexta-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-25T10:06:02-05:00"
+   "atualizado_em": "2026-12-25T23:10:11-05:00"
   },
-  "total_bruto_pagina": 103,
+  "total_bruto_pagina": 104,
   "excluidas_demo_rascunho": 1,
   "excluidas_vencidas": 52,
   "excluidas_nao_iniciadas": 2,
@@ -240,6 +240,25 @@
    "validade": "2026-12-25T23:59:59-05:00",
    "link": "https://www.jcpenney.com/m/jcpenney-coupons",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=jcpenney-2shimmer",
+   "imagem": null,
+   "logo_verificado": true,
+   "categoria": "moda",
+   "cidade": null,
+   "fonte": "página oficial da loja",
+   "verificado_em": "2026-12-25"
+  },
+  {
+   "id": "kohls-clearance-pos-natal",
+   "loja": "Kohl's",
+   "titulo": "Clearance pós-Natal da Kohl’s: Skechers Summits Eckler masculino por US$ 42 (de US$ 70)",
+   "preco": 42.0,
+   "preco_referencia": 70.0,
+   "moeda": "USD",
+   "mecanica": "preco_direto",
+   "codigo_cupom": null,
+   "validade": "2026-12-28T23:59:59-05:00",
+   "link": "https://www.kohls.com/product/prd-7605847/skechers-summits-eckler-mens-sneakers.jsp?isClearance=true&topSkuId=38459243",
+   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=kohls-clearance-pos-natal",
    "imagem": null,
    "logo_verificado": true,
    "categoria": "moda",
