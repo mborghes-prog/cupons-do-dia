@@ -104,6 +104,12 @@ gtag('config', 'G-E3JN17HCQ4');
 @media(max-width:1023px){#juno-studio .header-busca{position:static}}
 #juno-studio .header-busca nav.filters{flex-wrap:wrap;overflow:visible;padding-bottom:0}
 @media(min-width:640px){#juno-studio .header-busca{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}#juno-studio .header-busca .hb-row{flex:2 1 320px}#juno-studio .header-busca .tb-disc{flex:1 1 200px;margin-top:0}#juno-studio .header-busca .tf-label{flex:1 1 100%;margin-bottom:0}#juno-studio .header-busca nav.filters{flex:1 1 100%}}
+#juno-studio .filtros-linha{display:grid;grid-template-columns:1fr;gap:0 18px}
+@media(min-width:900px){#juno-studio .filtros-linha{grid-template-columns:repeat(3,minmax(0,1fr))}}
+#juno-studio .edition-bar{padding:18px}
+#juno-studio .chip-count{font-size:30px;padding:12px 22px;border-radius:14px;box-shadow:0 6px 22px rgba(255,219,83,.35);border-left:3px dashed rgba(37,29,53,.45)}
+#juno-studio .sb-promo{display:none!important}
+@media(min-width:900px){#juno-studio .page-shell{display:grid;grid-template-columns:280px minmax(0,1fr);grid-template-areas:"rail topbar" "rail main";column-gap:26px;align-items:stretch}#juno-studio .rail{grid-area:rail;position:sticky;top:0;height:100vh;max-height:100vh;overflow-y:auto;background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:18px 14px}#juno-studio .main-topbar{grid-area:topbar}#juno-studio .page-main{grid-area:main}#juno-studio .rail .sb-aside{position:static;transform:none;width:auto;max-height:none;overflow:visible;background:transparent;border:0;border-radius:0;padding:0;box-shadow:none}#juno-studio .rail .sb-head{display:none}#juno-studio .sb-close{display:none}#juno-studio .sb-overlay{display:none}}
 #juno-studio .toolbar-busca{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0 2px}
 #juno-studio .toolbar-busca .tb-field{display:block}
 #juno-studio .toolbar-busca .tb-search{flex:2 1 230px}
@@ -544,12 +550,12 @@ gtag('config', 'G-E3JN17HCQ4');
         <label class="tb-field tb-disc"><span class="edition" id="juno-discount-label">Desconto anunciado</span><select id="juno-discount"><option value="">Todos</option><option value="10">10% ou mais</option><option value="20">20% ou mais</option><option value="30">30% ou mais</option><option value="40">40% ou mais</option><option value="50">50% ou mais</option><option value="60">60% ou mais</option><option value="70">70% ou mais</option></select></label>
 <p class="tf-label qf-label" id="juno-qflabel">Busca rápida</p>
       <nav class="filters quick-filters" aria-label="Busca rápida" id="juno-quickfilters"></nav>
-      <p class="tf-label" id="juno-tipo-label">Tipo</p>
+      <div class="filtros-linha"><div class="fcol"><p class="tf-label" id="juno-tipo-label">Tipo</p>
       <nav class="filters type-filters" aria-label="Tipo" id="juno-tipofilters"></nav>
-      <p class="tf-label" id="juno-canal-label">Canal</p>
+      </div><div class="fcol"><p class="tf-label" id="juno-canal-label">Canal</p>
       <nav class="filters type-filters" aria-label="Canal" id="juno-canalfilters"></nav>
-      <p class="tf-label" id="juno-loc-label">Localização</p>
-      <nav class="filters type-filters" aria-label="Localização" id="juno-locfilters"></nav>
+      </div><div class="fcol"><p class="tf-label" id="juno-loc-label">Localização</p>
+      <nav class="filters type-filters" aria-label="Localização" id="juno-locfilters"></nav></div></div>
       </div>
       <div id="juno-home">
       
