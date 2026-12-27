@@ -2,20 +2,20 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-26T16:45:58.716552+00:00",
+  "gerado_em": "2026-12-27T16:36:01.614358+00:00",
   "edicao": {
    "data": "2026-12-25",
    "titulo": "Edição de sexta-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-26T07:06:18-05:00"
+   "atualizado_em": "2026-12-27T07:04:00-05:00"
   },
   "total_bruto_pagina": 104,
   "excluidas_demo_rascunho": 1,
-  "excluidas_vencidas": 58,
+  "excluidas_vencidas": 62,
   "excluidas_nao_iniciadas": 0,
   "avisos": [
    "Categorias da pagina sem equivalente na SPEC secao 2.3, mantidas em slug proprio (dado fiel a edicao; SPEC deve ser emendada): Achados Penny, Marketplaces, Pets, Restaurantes, Serviços",
    "Campo imagem: a pagina embute fotos como data URI base64 (nao sao URLs); imagem fica null nas ofertas sem foto em URL http(s).",
-   "28 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
+   "24 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
   ]
  },
  "offers": [
@@ -39,25 +39,6 @@
    "verificado_em": "2026-12-25"
   },
   {
-   "id": "walgreens-myw-rewards",
-   "loja": "Walgreens",
-   "titulo": "Walgreens até 26/12: MERRY20 (extra 20% OFF) · GIFT15 (15% OFF em US$ 40+) · GIFT20 (20% OFF em US$ 50+) — online",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "MERRY20",
-   "validade": "2026-12-26T23:59:59-05:00",
-   "link": "https://www.walgreens.com/offers/offers.jsp",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=walgreens-myw-rewards",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "farmacia",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-26"
-  },
-  {
    "id": "ulta-frag20",
    "loja": "Ulta Beauty",
    "titulo": "NOVO: 20% OFF em fragrâncias com o código FRAG20 — até 27/12 (inclui CHANEL)",
@@ -74,7 +55,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "aldi-encarte-1229",
@@ -134,25 +115,6 @@
    "verificado_em": "2026-12-25"
   },
   {
-   "id": "cvs-photo-codes",
-   "loja": "CVS Photo",
-   "titulo": "CVS Photo até 26/12: GIFT40 (40% OFF em tudo) · SLEIGH (60% OFF cartões) · JINGLE60 (60% OFF decoração de parede) · BOGOJOY · CHEERS · 12PRINTS",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "GIFT40",
-   "validade": "2026-12-26T23:59:59-05:00",
-   "link": "https://www.cvs.com/photo",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=cvs-photo-codes",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "farmacia",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-25"
-  },
-  {
    "id": "costco-warehouse-savings",
    "loja": "Costco",
    "titulo": "Costco (membros): Holiday Savings ONLINE vence HOJE 25/12 · Costco Direct até US$ 400 OFF até 28/12 · ASUS Vivobook US$ 999,99 (US$ 600 OFF) até 27/12",
@@ -191,25 +153,6 @@
    "verificado_em": "2026-12-25"
   },
   {
-   "id": "nike-finish",
-   "loja": "Nike",
-   "titulo": "FINISH: extra 25% OFF em estilos selecionados da sale da Nike",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "FINISH",
-   "validade": "2026-12-26T21:00:00-08:00",
-   "link": "https://www.nike.com/w/unisex-promotion-best-sellers-blue-lifestyle-13jrmz3rauvz8hfx3zcmvh",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=nike-finish",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "moda",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-26"
-  },
-  {
    "id": "kohls-clearance-pos-natal",
    "loja": "Kohl's",
    "titulo": "Clearance pós-Natal da Kohl’s: Skechers Summits Eckler masculino por US$ 42 (de US$ 70)",
@@ -226,7 +169,7 @@
    "categoria": "moda",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "jcpenney-beauty",
@@ -397,7 +340,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-packout-cabinet",
@@ -416,7 +359,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-husky-worklight",
@@ -435,7 +378,7 @@
    "categoria": "achados_penny",
    "cidade": "Tampa, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-johndeere-z320r",
@@ -454,7 +397,7 @@
    "categoria": "achados_penny",
    "cidade": "Clermont, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-hazel-vanity",
@@ -473,7 +416,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-kohler-forte",
@@ -492,7 +435,7 @@
    "categoria": "achados_penny",
    "cidade": "Orange Park, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-hampton-chelwood",
@@ -511,7 +454,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-milwaukee-stripper",
@@ -530,7 +473,7 @@
    "categoria": "achados_penny",
    "cidade": "West Palm Beach, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-dewalt-hedge",
@@ -549,7 +492,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-hd-dewalt-rightangle",
@@ -568,7 +511,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-26"
+   "verificado_em": "2026-12-27"
   },
   {
    "id": "penny-dg-lista-0112",
@@ -720,25 +663,6 @@
    "categoria": "servicos",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-23"
-  },
-  {
-   "id": "watigo-diagnostico",
-   "loja": "Watigo",
-   "titulo": "Divulgue sua oferta para brasileiros na Central Florida",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "DIVULGA-CUPONS",
-   "validade": "2026-12-26T23:59:59-05:00",
-   "link": "https://wa.me/14079141243?text=Ol%C3%A1!%20Vim%20pelo%20Cupons%20do%20Dia%20e%20quero%20divulgar%20minha%20empresa%20para%20brasileiros%20na%20Central%20Florida.%20(Campanha%3A%20DIVULGA-CUPONS)",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=watigo-diagnostico",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "servicos",
-   "cidade": "Orlando, FL · Central Florida",
-   "fonte": "edição publicada em cupons.watigo.app",
    "verificado_em": "2026-12-23"
   },
   {
