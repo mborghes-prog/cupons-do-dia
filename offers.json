@@ -2,20 +2,20 @@
  "meta": {
   "tipo": "feed_vivo",
   "fonte_url": "https://cupons.watigo.app/",
-  "gerado_em": "2026-12-30T15:23:09.652280+00:00",
+  "gerado_em": "2026-12-31T15:11:51.528533+00:00",
   "edicao": {
    "data": "2026-12-30",
    "titulo": "Edição de quarta-feira — Cupons do Dia",
-   "atualizado_em": "2026-12-30T10:07:28-05:00"
+   "atualizado_em": "2026-12-31T07:05:56-05:00"
   },
   "total_bruto_pagina": 127,
   "excluidas_demo_rascunho": 1,
-  "excluidas_vencidas": 68,
+  "excluidas_vencidas": 71,
   "excluidas_nao_iniciadas": 0,
   "avisos": [
    "Categorias da pagina sem equivalente na SPEC secao 2.3, mantidas em slug proprio (dado fiel a edicao; SPEC deve ser emendada): Achados Penny, Marketplaces, Pets, Restaurantes, Serviços",
    "Campo imagem: a pagina embute fotos como data URI base64 (nao sao URLs); imagem fica null nas ofertas sem foto em URL http(s).",
-   "40 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
+   "38 oferta(s) sem preco extraivel do titulo publicado ('por US$ X'): preco/preco_referencia = null, conforme SPEC secao 4.4."
   ]
  },
  "offers": [
@@ -93,7 +93,7 @@
    "categoria": "farmacia",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "jcpenney-newyou27",
@@ -150,7 +150,7 @@
    "categoria": "supermercado",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "samsclub-january-savings",
@@ -288,7 +288,7 @@
   {
    "id": "7eleven-ofertas-0105",
    "loja": "7-Eleven",
-   "titulo": "7-Eleven: café grande + item de padaria por US$ 3 e 2 Iced Cappuccinos por US$ 6 (membros) — snacks de US$ 1,25 terminam HOJE",
+   "titulo": "7-Eleven: café grande + item de padaria por US$ 3 e 2 Iced Cappuccinos por US$ 6 (membros)",
    "preco": 3.0,
    "preco_referencia": null,
    "moeda": "USD",
@@ -302,7 +302,7 @@
    "categoria": "restaurantes",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "publix-encarte-0101",
@@ -321,7 +321,7 @@
    "categoria": "supermercado",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "cvs-extracare-0102",
@@ -340,7 +340,7 @@
    "categoria": "farmacia",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ulta-love-your-skin",
@@ -435,7 +435,7 @@
    "categoria": "clubes",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "lowes-samsung-allin",
@@ -473,7 +473,7 @@
    "categoria": "casa",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "amazon-winter-sale",
@@ -579,7 +579,7 @@
    "moeda": "USD",
    "mecanica": "bogo",
    "codigo_cupom": null,
-   "validade": "2026-12-31T23:59:59-05:00",
+   "validade": "2027-12-31T23:59:59-05:00",
    "link": "https://www.sephora.com/beauty/beauty-offers",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=sephora-insider-1225",
    "imagem": null,
@@ -587,7 +587,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "petsmart-autoship40",
@@ -655,7 +655,7 @@
    "moeda": "USD",
    "mecanica": "gift_card",
    "codigo_cupom": null,
-   "validade": "2026-12-31T23:59:59-05:00",
+   "validade": null,
    "link": "https://regmovies.com/rewards",
    "link_pagina_oferta": "https://cupons.watigo.app/?oferta=cinema-regal-value-day",
    "imagem": null,
@@ -663,7 +663,7 @@
    "categoria": "cinema",
    "cidade": "Orlando, FL",
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-dg-lista-0112",
@@ -682,7 +682,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "jcpenney-beauty",
@@ -701,7 +701,7 @@
    "categoria": "beleza",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ebay-saveonparts",
@@ -720,7 +720,7 @@
    "categoria": "marketplaces",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "ebay-balance26",
@@ -739,7 +739,7 @@
    "categoria": "marketplaces",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "bestbuy-yearend-sale",
@@ -758,45 +758,7 @@
    "categoria": "tech",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
-  },
-  {
-   "id": "7now-711treat",
-   "loja": "7NOW",
-   "titulo": "US$ 7 OFF no 1º pedido 7NOW com o código 711TREAT",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "cupom_codigo",
-   "codigo_cupom": "711TREAT",
-   "validade": "2026-12-31T23:59:59-05:00",
-   "link": "https://www.7-eleven.com/7now/home",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=7now-711treat",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "restaurantes",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
-  },
-  {
-   "id": "lowes-cafe-0apr",
-   "loja": "Lowe's",
-   "titulo": "0% APR por 36 meses em eletros Café de US$ 2.999+",
-   "preco": null,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "preco_direto",
-   "codigo_cupom": null,
-   "validade": "2026-12-30T23:59:59-05:00",
-   "link": "https://www.lowes.com/l/savings/appliance-savings",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=lowes-cafe-0apr",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "casa",
-   "cidade": null,
-   "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "aaa-membership-50-off",
@@ -815,7 +777,7 @@
    "categoria": "servicos",
    "cidade": null,
    "fonte": "página oficial da loja",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "seaworld-holiday-sale",
@@ -948,26 +910,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
-  },
-  {
-   "id": "penny-hd-packout-cabinet",
-   "loja": "Home Depot",
-   "titulo": "Achado Penny NOVO: armário Milwaukee PACKOUT por US$ 0,01 (relato)",
-   "preco": 0.01,
-   "preco_referencia": null,
-   "moeda": "USD",
-   "mecanica": "preco_direto",
-   "codigo_cupom": null,
-   "validade": null,
-   "link": "https://www.homedepot.com",
-   "link_pagina_oferta": "https://cupons.watigo.app/?oferta=penny-hd-packout-cabinet",
-   "imagem": null,
-   "logo_verificado": true,
-   "categoria": "achados_penny",
-   "cidade": "Orlando, FL",
-   "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-husky-worklight",
@@ -986,7 +929,7 @@
    "categoria": "achados_penny",
    "cidade": "Tampa, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-johndeere-z320r",
@@ -1005,7 +948,7 @@
    "categoria": "achados_penny",
    "cidade": "Clermont, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-hazel-vanity",
@@ -1024,7 +967,7 @@
    "categoria": "achados_penny",
    "cidade": "Orlando, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-kohler-forte",
@@ -1043,7 +986,7 @@
    "categoria": "achados_penny",
    "cidade": "Orange Park, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-hampton-chelwood",
@@ -1062,7 +1005,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-milwaukee-stripper",
@@ -1081,7 +1024,7 @@
    "categoria": "achados_penny",
    "cidade": "West Palm Beach, FL",
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-dewalt-hedge",
@@ -1100,7 +1043,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   },
   {
    "id": "penny-hd-dewalt-rightangle",
@@ -1119,7 +1062,7 @@
    "categoria": "achados_penny",
    "cidade": null,
    "fonte": "relato da comunidade (conferido pela operação)",
-   "verificado_em": "2026-12-30"
+   "verificado_em": "2026-12-31"
   }
  ]
 }
